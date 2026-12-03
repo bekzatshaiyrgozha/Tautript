@@ -4,6 +4,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useI18n } from '../i18n';
 import { colors, radius } from '../theme';
+import { WebPortal } from './WebPortal';
 
 type Props = { visible: boolean; title: string; onClose: () => void; children: ReactNode };
 
@@ -24,7 +25,11 @@ export function BottomSheet({ visible, title, onClose, children }: Props) {
 
   // Web preview: a fixed overlay stays inside the iPhone frame (a Modal would cover the whole page)
   if (Platform.OS === 'web') {
-    return visible ? <View style={webOverlay}>{content}</View> : null;
+    return visible ? (
+      <WebPortal>
+        <View style={webOverlay}>{content}</View>
+      </WebPortal>
+    ) : null;
   }
 
   return (
