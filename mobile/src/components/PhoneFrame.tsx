@@ -7,6 +7,9 @@ import { colors } from '../theme';
 
 const PHONE = { width: 390, height: 844 }; // iPhone 14/15
 
+/** DOM id of the node inside the phone where web sheets are rendered (see WebPortal.web.tsx). */
+export const SHEET_HOST_ID = 'tautrip-sheet-host';
+
 /**
  * Web only: on a wide screen the app is shown inside an iPhone frame on a soft mountain
  * backdrop, so a link opened on a computer looks like a finished product.
@@ -33,6 +36,8 @@ export function PhoneFrame({ children }: { children: ReactNode }) {
             </View>
           </View>
           <View style={styles.screen}>{children}</View>
+          {/* Last child, so sheets paint above the screen; the phone's transform keeps them inside */}
+          <View id={SHEET_HOST_ID} style={styles.sheetHost} />
         </View>
       </View>
     </View>
@@ -88,4 +93,5 @@ const styles = StyleSheet.create({
   island: { width: 110, height: 32, borderRadius: 16, backgroundColor: '#111111' },
   icons: { flexDirection: 'row', alignItems: 'center', gap: 5, width: 60, justifyContent: 'flex-end' },
   screen: { flex: 1 },
+  sheetHost: { position: 'absolute', top: 0, left: 0 },
 });
