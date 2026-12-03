@@ -8,6 +8,7 @@ Every site has its own small parser below; a site that fails is reported and ski
 the others still go to the file. Each offer keeps the link to the page it came from.
 
 Sites (from the team research): Azimut Travel, Algri Travel, Monte.
+Equipment rental prices: Sxodim's list of rental shops in Almaty → rentals.json next to offers.json.
 Not parsed yet: Sxodim (city picker is rendered by JavaScript), Ticketon (bot protection
 answers with a queue page), Kan Tengri (no prices on the pages), uvu.kz (transport site,
 not a tour operator).
@@ -232,6 +233,58 @@ def parse_monte() -> list[dict]:
     return offers
 
 
+# ---------- Equipment rental: Sxodim's list of rental shops in Almaty (prices per day) ----------
+
+RENTALS_URL = "https://sxodim.com/almaty/article/idu-v-pohod-i-beru-s-soboy-5-mest-v-almaty-gde-mozhno-arendovat-snaryazhenie"
+RENTAL_ITEMS = {
+    "tent2": r"двухместная палатка",
+    "sleepingBag": r"спальный мешок",
+    "mat": r"каремат",
+    "combo2": r"комбо на двоих",
+}
+
+
+def parse_rentals() -> dict:
+    page = fetch(RENTALS_URL)
+    updated = re.search(r'dateModified"?\s*[:=]\s*"(\d{4}-\d{2}-\d{2})', page)
+    body = re.sub(r"<script.*?</script>|<style.*?</style>", " ", page, flags=re.S)
+    body = re.sub(r"<(h2|h3|p|li|br)[^>]*>", "\n", body)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", body))
+    text = re.sub(r"[ \t\u200b]+", " ", text)
+    blocks = re.split(r"Посмотреть эту публикацию в Instagram", text)
+    shops = []
+    for before, block in zip(blocks, blocks[1:]):
+        name = before.strip().split("\n")[-1].strip()
+        handle = re.search(r"\(@([\w.]+)\)", block)
+        cost = re.search(r"Стоимость аренды\s*:\s*([^\n]+)", block)
+        if not cost:
+            continue
+        prices = {}
+        for key, pattern in RENTAL_ITEMS.items():
+            found = re.search(pattern + r"\s*—\s*(от\s+)?(\d[\d\s]*)\s*тенге", cost.group(1))
+            if found:
+                prices[key] = {"priceKzt": money(found.group(2)), "from": bool(found.group(1))}
+        address = re.search(r"Адрес\s*:\s*([^\n]+)", block)
+        hours = re.search(r"Режим работы\s*:\s*([^\n]+)", block)
+        shops.append(
+            {
+                "id": re.sub(r"\W+", "-", name.lower()).strip("-"),
+                "name": name,
+                "instagram": handle.group(1) if handle else None,
+                "address": address.group(1).strip().strip(",") if address else None,
+                "hours": hours.group(1).strip() if hours else None,
+                "prices": prices,
+            }
+        )
+    return {
+        "source": "sxodim.com",
+        "sourceUrl": RENTALS_URL,
+        "sourceUpdated": updated.group(1) if updated else None,
+        "checkedAt": TODAY.isoformat(),
+        "shops": shops,
+    }
+
+
 COMPANIES = {
     "azimut": {"name": "Azimut Travel", "site": "https://azimut-travel.kz", "parse": parse_azimut},
     "algri": {"name": "Algri Travel", "site": "https://algritravel.kz", "parse": parse_algri},
@@ -262,6 +315,14 @@ def main() -> None:
     data = {"generatedAt": dt.datetime.now().isoformat(timespec="seconds"), "sources": sources, "offers": offers}
     args.out.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"→ {args.out} ({len(offers)} offers)")
+
+    rentals_out = args.out.with_name("rentals.json")
+    try:
+        rentals = parse_rentals()
+        rentals_out.write_text(json.dumps(rentals, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"→ {rentals_out} ({len(rentals['shops'])} rental shops)")
+    except Exception as error:
+        print(f"Rentals: FAILED ({error}), {rentals_out} left as it was", file=sys.stderr)
 
 
 if __name__ == "__main__":

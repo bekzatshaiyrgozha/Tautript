@@ -4,7 +4,6 @@ import { Alert, Pressable, ScrollView, StyleSheet, Text, View } from 'react-nati
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Avatar } from '../../components/Avatar';
-import { LanguageSwitcher } from '../../components/LanguageSwitcher';
 import { useI18n } from '../../i18n';
 import { useAuth } from '../../state/auth';
 import { useStore } from '../../state/store';
@@ -60,11 +59,6 @@ export default function ProfileScreen() {
 
         <View style={styles.stats}>
           <StatBox value={favorites.tours.length} label={t('profile.favorites')} />
-        </View>
-
-        <View style={styles.card}>
-          <Text style={styles.label}>{t('profile.language')}</Text>
-          <LanguageSwitcher />
         </View>
 
         <View style={styles.about}>

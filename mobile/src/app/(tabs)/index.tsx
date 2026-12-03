@@ -7,6 +7,7 @@ import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';
 import { Avatar } from '../../components/Avatar';
 import { HeartButton } from '../../components/HeartButton';
 import { LandscapeArt } from '../../components/LandscapeArt';
+import { LanguageButton } from '../../components/LanguageButton';
 import { LevelChip } from '../../components/LevelChip';
 import { MountainThumb } from '../../components/MountainThumb';
 import { DATA_UPDATED, SOURCE_COMPANIES, TOURS, type Tour } from '../../data/tours';
@@ -43,9 +44,12 @@ export default function HomeScreen() {
             <MountainThumb size={34} />
             <Text style={styles.brandText}>TauTrip</Text>
           </View>
-          <Pressable onPress={() => router.navigate('/(tabs)/profile')} accessibilityLabel={t('tabs.profile')}>
-            <Avatar uri={profile.avatarUri} name={name} size={40} />
-          </Pressable>
+          <View style={styles.topActions}>
+            <LanguageButton />
+            <Pressable onPress={() => router.navigate('/(tabs)/profile')} accessibilityLabel={t('tabs.profile')}>
+              <Avatar uri={profile.avatarUri} name={name} size={40} />
+            </Pressable>
+          </View>
         </View>
 
         <Text style={styles.hello} numberOfLines={1}>
@@ -169,6 +173,7 @@ const styles = StyleSheet.create({
   content: { padding: 16, gap: 16, paddingBottom: 32 },
   top: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   brand: { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  topActions: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   brandText: { fontSize: 22, fontWeight: '800', color: colors.primaryDark, letterSpacing: -0.5 },
   hello: { fontSize: 15, color: colors.muted, marginTop: -4 },
   hero: { height: 210, borderRadius: radius.lg + 4, overflow: 'hidden', justifyContent: 'flex-end', backgroundColor: colors.primaryDark },

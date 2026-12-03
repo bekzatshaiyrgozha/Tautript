@@ -1,0 +1,194 @@
+{
+  "source": "sxodim.com",
+  "sourceUrl": "https://sxodim.com/almaty/article/idu-v-pohod-i-beru-s-soboy-5-mest-v-almaty-gde-mozhno-arendovat-snaryazhenie",
+  "sourceUpdated": "2026-10-21",
+  "checkedAt": "2026-12-03",
+  "shops": [
+    {
+      "id": "boomprokat",
+      "name": "Boomprokat",
+      "instagram": "boom.prokat",
+      "address": "ул. Сатпаева, 4",
+      "hours": "круглосуточно",
+      "prices": {
+        "combo2": {
+          "priceKzt": 4990,
+          "from": true
+        }
+      }
+    },
+    {
+      "id": "zev-s",
+      "name": "Zev`s",
+      "instagram": "zevs.rental",
+      "address": "пр. Достык, 123/1",
+      "hours": "ежедневно с 08:00 до 19:00",
+      "prices": {
+        "tent2": {
+          "priceKzt": 2990,
+          "from": true
+        },
+        "sleepingBag": {
+          "priceKzt": 990,
+          "from": true
+        }
+      }
+    },
+    {
+      "id": "gotourist",
+      "name": "GoTourist",
+      "instagram": "gotourist.kz",
+      "address": "ул. Курмангазы, 48а, пр. Достык, 250",
+      "hours": "круглосуточно",
+      "prices": {
+        "tent2": {
+          "priceKzt": 3000,
+          "from": true
+        },
+        "sleepingBag": {
+          "priceKzt": 1500,
+          "from": true
+        },
+        "mat": {
+          "priceKzt": 1000,
+          "from": false
+        }
+      }
+    },
+    {
+      "id": "atlant",
+      "name": "Atlant",
+      "instagram": "atlant_ala",
+      "address": "пр. Достык, 107/1",
+      "hours": "круглосуточно",
+      "prices": {
+        "tent2": {
+          "priceKzt": 3000,
+          "from": true
+        },
+        "sleepingBag": {
+          "priceKzt": 1500,
+          "from": true
+        },
+        "mat": {
+          "priceKzt": 1000,
+          "from": false
+        }
+      }
+    },
+    {
+      "id": "töbe",
+      "name": "TÖBE",
+      "instagram": "tobe.kz",
+      "address": "пр. Абая, 15",
+      "hours": "ежедневно с 08:00 до 20:00",
+      "prices": {
+        "tent2": {
+          "priceKzt": 3000,
+          "from": true
+        },
+        "sleepingBag": {
+          "priceKzt": 1500,
+          "from": true
+        },
+        "mat": {
+          "priceKzt": 1000,
+          "from": false
+        }
+      }
+    },
+    {
+      "id": "barys",
+      "name": "Barys",
+      "instagram": "barys_prokat",
+      "address": "пр. Достык, 109",
+      "hours": "ежедневно с 08:00 до 01:00",
+      "prices": {
+        "tent2": {
+          "priceKzt": 3500,
+          "from": true
+        },
+        "sleepingBag": {
+          "priceKzt": 1500,
+          "from": true
+        },
+        "mat": {
+          "priceKzt": 1000,
+          "from": false
+        }
+      }
+    },
+    {
+      "id": "jaigoi",
+      "name": "JaiGoi",
+      "instagram": "jai.go.i",
+      "address": "ул. Курмангазы, 33",
+      "hours": "Пн-Чт: 10:00-23:00, Пт-Вс: 09:00-23:00",
+      "prices": {
+        "tent2": {
+          "priceKzt": 3500,
+          "from": false
+        },
+        "sleepingBag": {
+          "priceKzt": 1500,
+          "from": true
+        },
+        "mat": {
+          "priceKzt": 1000,
+          "from": false
+        }
+      }
+    },
+    {
+      "id": "tolagai",
+      "name": "Tolagai",
+      "instagram": "bibomen",
+      "address": "ул. Ньютона, 1",
+      "hours": "ежедневно с 08:00 до 20:00",
+      "prices": {
+        "tent2": {
+          "priceKzt": 4000,
+          "from": false
+        },
+        "sleepingBag": {
+          "priceKzt": 1500,
+          "from": true
+        }
+      }
+    },
+    {
+      "id": "peak",
+      "name": "Peak",
+      "instagram": "peak_rental",
+      "address": "ул. Сатпаева, 4",
+      "hours": "круглосуточно",
+      "prices": {
+        "tent2": {
+          "priceKzt": 4000,
+          "from": true
+        },
+        "sleepingBag": {
+          "priceKzt": 1500,
+          "from": false
+        },
+        "mat": {
+          "priceKzt": 1000,
+          "from": false
+        }
+      }
+    },
+    {
+      "id": "skadi",
+      "name": "Skadi",
+      "instagram": "nurbalance",
+      "address": "пр. Абая, 30",
+      "hours": "ежедневно с 09:00 до 01:00",
+      "prices": {
+        "combo2": {
+          "priceKzt": 8000,
+          "from": true
+        }
+      }
+    }
+  ]
+}
