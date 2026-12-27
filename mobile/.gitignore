@@ -42,3 +42,6 @@ yarn-error.*
 tautrip-demo.zip
 .vercel
 .env.local
+
+# Commercial JUZ40 fonts (TypeType licence): keep out of the public repo; Vercel uploads them via .vercelignore
+assets/fonts/Juz40-*

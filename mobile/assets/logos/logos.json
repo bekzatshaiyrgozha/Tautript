@@ -1,0 +1,73 @@
+{
+  "azimut": {
+    "file": "azimut.png",
+    "source": "https://azimut-travel.kz/favicon.png",
+    "kind": "icon",
+    "quality": "good"
+  },
+  "algri": {
+    "file": "algri.png",
+    "source": "https://algritravel.kz/i/logo.webp",
+    "kind": "header-logo",
+    "quality": "ok"
+  },
+  "monte": {
+    "file": "monte-emblem.png",
+    "source": "Drawn for TauTrip as a stand-in: no clean official logo was available (inspired by the blue \"M\" favicon on mnt.kz)",
+    "kind": "made-up",
+    "quality": "good"
+  },
+  "jaigoi": {
+    "file": "jaigoi.png",
+    "source": "https://jaigoi.kz/",
+    "kind": "header-logo",
+    "quality": "good"
+  },
+  "skadi": {
+    "file": "skadi.png",
+    "source": "https://static.tildacdn.pro/tild6362-6134-4034-b733-363739376631/logo.png",
+    "kind": "header-logo",
+    "quality": "good"
+  },
+  "missing": [
+    "boomprokat",
+    "zev-s",
+    "barys"
+  ],
+  "toor": {
+    "kind": "icon",
+    "file": "toor.png",
+    "source": "https://toor.kz/wp-content/uploads/turymedia/site-icon-512-300x300.png",
+    "quality": "good"
+  },
+  "gotourist": {
+    "file": "gotourist.png",
+    "source": "https://s.taplink.ru/a/f/e/d/1/a0183a.jpg",
+    "kind": "avatar",
+    "quality": "good"
+  },
+  "atlant": {
+    "file": "atlant.png",
+    "source": "https://s.taplink.ru/a/1/b/e/2/a01850.jpg",
+    "kind": "avatar",
+    "quality": "good"
+  },
+  "tolagai": {
+    "file": "tolagai.png",
+    "source": "https://s.taplink.ru/a/2/8/a/9/2b684a.jpg",
+    "kind": "avatar",
+    "quality": "good"
+  },
+  "tobe": {
+    "file": "tobe.png",
+    "source": "https://s.taplink.ru/a/3/c/a/5/692c61.png",
+    "kind": "avatar",
+    "quality": "good"
+  },
+  "peak": {
+    "file": "peak-emblem.png",
+    "source": "Drawn for TauTrip as a stand-in: no clean official logo was available (storefront sign reads \"PEAK\")",
+    "kind": "made-up",
+    "quality": "good"
+  }
+}

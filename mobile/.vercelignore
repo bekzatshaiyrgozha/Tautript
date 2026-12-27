@@ -1,0 +1,6 @@
+# Vercel CLI uploads (a .vercelignore replaces .gitignore for deploys, so the local JUZ40 fonts still go up)
+node_modules
+.expo
+dist
+web-build
+.vercel

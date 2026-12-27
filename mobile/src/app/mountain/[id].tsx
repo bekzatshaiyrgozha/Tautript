@@ -9,7 +9,7 @@ import { RouteCard } from '../../components/RouteCard';
 import { getMountain } from '../../data/mountains';
 import { routesForMountain } from '../../data/routes';
 import { useI18n } from '../../i18n';
-import { colors, radius } from '../../theme';
+import { colors, radius, fonts } from '../../theme';
 
 export default function MountainScreen() {
   const { t, loc, num, duration } = useI18n();
@@ -72,13 +72,13 @@ function Meta({ icon, text }: { icon: keyof typeof Ionicons.glyphMap; text: stri
 const styles = StyleSheet.create({
   content: { padding: 16, gap: 16, paddingBottom: 32 },
   hero: { backgroundColor: colors.primary, borderRadius: radius.lg, padding: 20, gap: 6 },
-  heroHeight: { fontSize: 40, fontWeight: '800', color: '#FFFFFF' },
-  heroName: { fontSize: 20, fontWeight: '600', color: '#FFFFFF', opacity: 0.9 },
+  heroHeight: { fontFamily: fonts.bold, fontSize: 40, color: '#FFFFFF' },
+  heroName: { fontFamily: fonts.medium, fontSize: 20, color: '#FFFFFF', opacity: 0.9 },
   heroMeta: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 12, marginTop: 8 },
   metaItem: { flexDirection: 'row', alignItems: 'center', gap: 4 },
-  metaText: { fontSize: 14, color: '#FFFFFF' },
-  description: { fontSize: 16, lineHeight: 24, color: colors.text },
-  section: { fontSize: 18, fontWeight: '700', color: colors.text, marginTop: 8 },
+  metaText: { fontFamily: fonts.regular, fontSize: 14, color: '#FFFFFF' },
+  description: { fontFamily: fonts.regular, fontSize: 16, lineHeight: 24, color: colors.text },
+  section: { fontFamily: fonts.bold, fontSize: 18, color: colors.text, marginTop: 8 },
   routes: { gap: 12 },
-  muted: { fontSize: 14, color: colors.muted },
+  muted: { fontFamily: fonts.regular, fontSize: 14, color: colors.muted },
 });

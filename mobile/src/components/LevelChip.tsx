@@ -3,7 +3,7 @@ import { StyleSheet, Text, View } from 'react-native';
 import { LEVELS } from '../data/levels';
 import type { Level } from '../data/types';
 import { useI18n } from '../i18n';
-import { radius } from '../theme';
+import { radius, fonts } from '../theme';
 
 export function LevelChip({ level }: { level: Level }) {
   const { t } = useI18n();
@@ -17,5 +17,5 @@ export function LevelChip({ level }: { level: Level }) {
 
 const styles = StyleSheet.create({
   chip: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: radius.pill },
-  text: { fontSize: 13, fontWeight: '600' },
+  text: { fontFamily: fonts.medium, fontSize: 13, },
 });

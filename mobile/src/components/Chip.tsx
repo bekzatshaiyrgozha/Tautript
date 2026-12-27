@@ -1,6 +1,6 @@
 import { Pressable, StyleSheet, Text } from 'react-native';
 
-import { colors, radius } from '../theme';
+import { colors, radius, fonts } from '../theme';
 
 /** Selectable pill (gender, preferences). */
 export function Chip({ label, selected, onPress }: { label: string; selected: boolean; onPress: () => void }) {
@@ -26,6 +26,6 @@ const styles = StyleSheet.create({
     backgroundColor: colors.card,
   },
   selected: { backgroundColor: colors.primary, borderColor: colors.primary },
-  text: { fontSize: 14, color: colors.text },
-  textSelected: { color: '#FFFFFF', fontWeight: '600' },
+  text: { fontFamily: fonts.regular, fontSize: 14, color: colors.text },
+  textSelected: { fontFamily: fonts.medium, color: '#FFFFFF', },
 });

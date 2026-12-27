@@ -1,7 +1,7 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { colors } from '../theme';
+import { colors, fonts } from '../theme';
 
 export function EmptyState({ icon, title, text }: { icon: keyof typeof Ionicons.glyphMap; title: string; text: string }) {
   return (
@@ -15,6 +15,6 @@ export function EmptyState({ icon, title, text }: { icon: keyof typeof Ionicons.
 
 const styles = StyleSheet.create({
   box: { alignItems: 'center', paddingVertical: 48, paddingHorizontal: 24, gap: 8 },
-  title: { fontSize: 17, fontWeight: '700', color: colors.text, textAlign: 'center' },
-  text: { fontSize: 14, color: colors.muted, textAlign: 'center', lineHeight: 20 },
+  title: { fontFamily: fonts.bold, fontSize: 17, color: colors.text, textAlign: 'center' },
+  text: { fontFamily: fonts.regular, fontSize: 14, color: colors.muted, textAlign: 'center', lineHeight: 20 },
 });

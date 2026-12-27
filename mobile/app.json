@@ -30,7 +30,17 @@
     "plugins": [
       "expo-router",
       "expo-secure-store",
-      "expo-font"
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/Juz40-Regular.otf",
+            "./assets/fonts/Juz40-Medium.otf",
+            "./assets/fonts/Juz40-Bold.otf"
+          ]
+        }
+      ],
+      "expo-web-browser"
     ],
     "scheme": "tautrip"
   }

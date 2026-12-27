@@ -1,133 +1,194 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
+import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import { router } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';
 
 import { Avatar } from '../../components/Avatar';
+import { BrandLogo } from '../../components/BrandLogo';
+import { FadeIn } from '../../components/FadeIn';
 import { HeartButton } from '../../components/HeartButton';
-import { LandscapeArt } from '../../components/LandscapeArt';
 import { LanguageButton } from '../../components/LanguageButton';
 import { LevelChip } from '../../components/LevelChip';
-import { MountainThumb } from '../../components/MountainThumb';
-import { DATA_UPDATED, SOURCE_COMPANIES, TOURS, type Tour } from '../../data/tours';
-import { useI18n, type StringKey } from '../../i18n';
+import { Logo } from '../../components/Logo';
+import { PlacePhoto } from '../../components/PlacePhoto';
+import { CompanyStack, PriceTag } from '../../components/TourCard';
+import { CATEGORIES } from '../../data/categories';
+import rentals from '../../data/rentals.json';
+import { COMPANIES, SOURCE_COMPANIES, TOURS, type CompanyId, type Tour } from '../../data/tours';
+import { useI18n } from '../../i18n';
 import { useAuth } from '../../state/auth';
 import { useStore } from '../../state/store';
-import { colors, radius } from '../../theme';
+import { TAB_BAR_SPACE, colors, fonts, radius } from '../../theme';
 
-type Quick = { icon: keyof typeof Ionicons.glyphMap; labelKey: StringKey; go: () => void };
-
-const HOW: { icon: keyof typeof Ionicons.glyphMap; title: StringKey; text: StringKey }[] = [
-  { icon: 'search', title: 'home.how1.title', text: 'home.how1.text' },
-  { icon: 'git-compare-outline', title: 'home.how2.title', text: 'home.how2.text' },
-  { icon: 'checkbox-outline', title: 'home.how3.title', text: 'home.how3.text' },
-];
+type Shop = { id: string; prices: Record<string, { priceKzt: number } | undefined> };
+// Shops marked closed (Yandex Maps: "permanently closed") stay in the data but are not shown
+const SHOPS = (rentals.shops as unknown as (Shop & { closed?: boolean })[]).filter((s) => !s.closed);
+const CHEAPEST_RENT = Math.min(
+  ...SHOPS.flatMap((s) => Object.values(s.prices).map((p) => p?.priceKzt ?? Infinity)),
+);
+const PARTNERS = [...new Set(TOURS.flatMap((x) => x.offers.map((o) => o.company)))] as CompanyId[];
 
 export default function HomeScreen() {
-  const { t, date } = useI18n();
+  const { t, money } = useI18n();
   const { user } = useAuth();
-  const { profile } = useStore();
+  const { profile, checked } = useStore();
   const name = user?.name ?? '';
-
-  const quick: Quick[] = [
-    { icon: 'map-outline', labelKey: 'home.quickTours', go: () => router.navigate('/(tabs)/tours') },
-    { icon: 'bag-handle-outline', labelKey: 'home.quickEquipment', go: () => router.navigate('/(tabs)/equipment') },
-    { icon: 'checkbox-outline', labelKey: 'home.quickChecklist', go: () => router.push('/checklist') },
-  ];
+  const firstName = name.split(' ')[0] || name;
 
   return (
     <SafeAreaView style={styles.screen} edges={['top']}>
-      <ScrollView contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
+      <ScrollView contentContainerStyle={[styles.content, { paddingBottom: TAB_BAR_SPACE }]} showsVerticalScrollIndicator={false}>
         <View style={styles.top}>
-          <View style={styles.brand}>
-            <MountainThumb size={34} />
-            <Text style={styles.brandText}>TauTrip</Text>
-          </View>
+          <Logo size={34} />
           <View style={styles.topActions}>
             <LanguageButton />
             <Pressable onPress={() => router.navigate('/(tabs)/profile')} accessibilityLabel={t('tabs.profile')}>
-              <Avatar uri={profile.avatarUri} name={name} size={40} />
+              <Avatar uri={profile.avatarUri} name={name} size={42} />
             </Pressable>
           </View>
         </View>
 
-        <Text style={styles.hello} numberOfLines={1}>
-          {t('home.hello', { name })}
-        </Text>
+        <FadeIn>
+          <Text style={styles.hello} numberOfLines={1}>
+            {t('home.hello', { name: firstName })}
+          </Text>
+        </FadeIn>
 
-        <View style={styles.hero}>
-          <LandscapeArt art="peak" style={StyleSheet.absoluteFill} />
-          <Svg style={StyleSheet.absoluteFill} width="100%" height="100%">
-            <Defs>
-              <LinearGradient id="home-shade" x1="0" y1="0" x2="0" y2="1">
-                <Stop offset="0.1" stopColor="#0B1F18" stopOpacity="0.05" />
-                <Stop offset="1" stopColor="#0B1F18" stopOpacity="0.82" />
-              </LinearGradient>
-            </Defs>
-            <Rect width="100%" height="100%" fill="url(#home-shade)" />
-          </Svg>
-          <View style={styles.heroText}>
-            <Text style={styles.heroTitle}>{t('home.heroTitle')}</Text>
-            <Text style={styles.heroSub}>{t('home.heroText')}</Text>
-            <Pressable style={styles.heroButton} onPress={() => router.navigate('/(tabs)/tours')} accessibilityRole="button">
-              <Text style={styles.heroButtonText}>{t('home.heroCta')}</Text>
-              <Ionicons name="arrow-forward" size={16} color="#FFFFFF" />
-            </Pressable>
-          </View>
-        </View>
-
-        <View style={styles.quickRow}>
-          {quick.map((q) => (
-            <Pressable key={q.labelKey} style={styles.quick} onPress={q.go} accessibilityRole="button">
-              <View style={styles.quickIcon}>
-                <Ionicons name={q.icon} size={22} color={colors.primaryDark} />
-              </View>
-              <Text style={styles.quickLabel}>{t(q.labelKey)}</Text>
-            </Pressable>
-          ))}
-        </View>
-
-        <View style={styles.sectionHead}>
-          <Text style={styles.section}>{t('home.popular')}</Text>
-          <Pressable onPress={() => router.navigate('/(tabs)/tours')} hitSlop={8}>
-            <Text style={styles.link}>{t('home.seeAll')}</Text>
-          </Pressable>
-        </View>
-
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.carousel} contentContainerStyle={styles.carouselContent}>
-          {TOURS.map((tour) => (
-            <FeaturedCard key={tour.id} tour={tour} />
-          ))}
-        </ScrollView>
-
-        <Text style={styles.section}>{t('home.how')}</Text>
-        <View style={styles.how}>
-          {HOW.map((step, index) => (
-            <View key={step.title} style={styles.howRow}>
-              <View style={styles.howIcon}>
-                <Ionicons name={step.icon} size={20} color="#FFFFFF" />
-              </View>
-              <View style={styles.howBody}>
-                <Text style={styles.howTitle}>
-                  {index + 1}. {t(step.title)}
-                </Text>
-                <Text style={styles.howText}>{t(step.text)}</Text>
-              </View>
+        <FadeIn delay={60}>
+          <PlacePhoto id="hero" art="peak" style={styles.hero} shade="full">
+            <View style={styles.heroBadge}>
+              <Ionicons name="sparkles" size={12} color="#FFFFFF" />
+              <Text style={styles.heroBadgeText}>{t('home.toursCount', { tours: TOURS.length, companies: SOURCE_COMPANIES })}</Text>
             </View>
-          ))}
-        </View>
+            <View style={styles.heroText}>
+              <Text style={styles.heroTitle}>{t('home.heroTitle')}</Text>
+              <Text style={styles.heroSub}>{t('home.heroText')}</Text>
+              <Pressable
+                style={({ pressed }) => [styles.heroButton, pressed && styles.pressed]}
+                onPress={() => router.navigate('/(tabs)/tours')}
+                accessibilityRole="button"
+              >
+                <Text style={styles.heroButtonText}>{t('home.heroCta')}</Text>
+                <Ionicons name="arrow-forward" size={16} color="#FFFFFF" />
+              </Pressable>
+            </View>
+          </PlacePhoto>
+        </FadeIn>
 
-        <Text style={styles.note}>
-          {t('home.dataNote')} {t('tours.dataNote', { count: SOURCE_COMPANIES, date: date(DATA_UPDATED) })}
-        </Text>
+        <FadeIn delay={120}>
+          <Pressable
+            onPress={() => router.navigate('/(tabs)/tours')}
+            style={({ pressed }) => [styles.search, pressed && styles.pressed]}
+            accessibilityRole="search"
+          >
+            <Ionicons name="search" size={19} color={colors.primary} />
+            <Text style={styles.searchText}>{t('home.searchWhere')}</Text>
+            <View style={styles.searchIcon}>
+              <Ionicons name="options-outline" size={18} color="#FFFFFF" />
+            </View>
+          </Pressable>
+        </FadeIn>
+
+        <FadeIn delay={160}>
+          <Text style={styles.section}>{t('home.categories')}</Text>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.bleed} contentContainerStyle={styles.catRow}>
+            {CATEGORIES.filter((c) => c.key !== 'all').map((c) => (
+              <Pressable
+                key={c.key}
+                onPress={() => router.navigate({ pathname: '/(tabs)/tours', params: { category: c.key } })}
+                style={({ pressed }) => [styles.cat, pressed && styles.pressed]}
+                accessibilityRole="button"
+              >
+                <PlacePhoto id={c.photo} art={c.art} style={styles.catPhoto} />
+                <Text style={styles.catLabel}>{t(c.label)}</Text>
+              </Pressable>
+            ))}
+          </ScrollView>
+        </FadeIn>
+
+        <FadeIn delay={200}>
+          <View style={styles.sectionHead}>
+            <Text style={styles.section}>{t('home.popular')}</Text>
+            <Pressable onPress={() => router.navigate('/(tabs)/tours')} hitSlop={8}>
+              <Text style={styles.link}>{t('home.seeAll')}</Text>
+            </Pressable>
+          </View>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.bleed} contentContainerStyle={styles.carouselContent}>
+            {TOURS.map((tour) => (
+              <FeaturedCard key={tour.id} tour={tour} />
+            ))}
+          </ScrollView>
+        </FadeIn>
+
+        <FadeIn delay={240}>
+          <Text style={styles.section}>{t('home.prepare')}</Text>
+          <View style={styles.prepRow}>
+            <Pressable
+              onPress={() => router.navigate('/(tabs)/equipment')}
+              style={({ pressed }) => [styles.prepPress, pressed && styles.pressed]}
+              accessibilityRole="button"
+              accessibilityLabel={t('home.rentTitle')}
+            >
+              <PlacePhoto id="gear-rent" art="lake" style={styles.prep} shade="full">
+                <View style={styles.prepIcon}>
+                  <MaterialCommunityIcons name="bag-personal" size={22} color={colors.primaryDark} />
+                </View>
+                <View style={styles.prepBottom}>
+                  <Text style={styles.prepTitleLight}>{t('home.rentTitle')}</Text>
+                  <Text style={styles.prepTextLight} numberOfLines={2}>
+                    {t('home.rentText', { count: SHOPS.length, price: money(CHEAPEST_RENT) })}
+                  </Text>
+                </View>
+                <View style={styles.prepArrow}>
+                  <MaterialCommunityIcons name="arrow-right" size={16} color="#FFFFFF" />
+                </View>
+              </PlacePhoto>
+            </Pressable>
+            <Pressable
+              onPress={() => router.push('/checklist')}
+              style={({ pressed }) => [styles.prepPress, pressed && styles.pressed]}
+              accessibilityRole="button"
+              accessibilityLabel={t('home.checklistTitle')}
+            >
+              <PlacePhoto id="gear-checklist" art="peak" style={styles.prep} shade="full">
+                <View style={styles.prepIcon}>
+                  <MaterialCommunityIcons name="clipboard-check-outline" size={22} color={colors.accent} />
+                </View>
+                <View style={styles.prepBottom}>
+                  <Text style={styles.prepTitleLight}>{t('home.checklistTitle')}</Text>
+                  <Text style={styles.prepTextLight} numberOfLines={2}>
+                    {checked.length > 0 ? t('home.checklistPacked', { count: checked.length }) : t('home.checklistText')}
+                  </Text>
+                </View>
+                <View style={[styles.prepArrow, styles.prepArrowAccent]}>
+                  <MaterialCommunityIcons name="arrow-right" size={16} color="#FFFFFF" />
+                </View>
+              </PlacePhoto>
+            </Pressable>
+          </View>
+        </FadeIn>
+
+        <FadeIn delay={280}>
+          <Text style={styles.section}>{t('home.partners')}</Text>
+          <View style={styles.partners}>
+            {PARTNERS.map((id) => (
+              <View key={id} style={styles.partner}>
+                <BrandLogo id={id} name={COMPANIES[id]?.name ?? id} color={COMPANIES[id]?.color} size={40} />
+                <Text style={styles.partnerName} numberOfLines={2}>
+                  {COMPANIES[id]?.name ?? id}
+                </Text>
+              </View>
+            ))}
+          </View>
+        </FadeIn>
       </ScrollView>
     </SafeAreaView>
   );
 }
 
 function FeaturedCard({ tour }: { tour: Tour }) {
-  const { t, loc, priceFrom, dayRange } = useI18n();
+  const { t, loc, dayRange } = useI18n();
   return (
     <View style={styles.card}>
       <Pressable
@@ -135,21 +196,24 @@ function FeaturedCard({ tour }: { tour: Tour }) {
         style={({ pressed }) => pressed && styles.pressed}
         accessibilityRole="button"
       >
-        <View style={styles.cardImage}>
-          <LandscapeArt art={tour.art} style={StyleSheet.absoluteFill} />
-          <View style={styles.price}>
-            <Text style={styles.priceText}>{priceFrom(tour.priceKzt)}</Text>
+        <PlacePhoto id={tour.id} art={tour.art} style={styles.cardImage} shade="bottom">
+          <View style={styles.cardLevel}>
+            <LevelChip level={tour.level} />
           </View>
-        </View>
-        <View style={styles.cardBody}>
-          <Text style={styles.cardTitle} numberOfLines={1}>
+          <Text style={styles.cardTitle} numberOfLines={2}>
             {loc(tour.name)}
           </Text>
-          <View style={styles.cardMeta}>
-            <LevelChip level={tour.level} />
-            <Text style={styles.cardDuration}>
-              {t('tours.companies', { count: tour.companies })} · {dayRange(tour.minDays, tour.maxDays)}
+        </PlacePhoto>
+        <View style={styles.cardBody}>
+          <View style={styles.cardMetaRow}>
+            <Ionicons name="time-outline" size={14} color={colors.muted} />
+            <Text style={styles.cardDuration} numberOfLines={1}>
+              {dayRange(tour.minDays, tour.maxDays)} · {t('tours.companies', { count: tour.companies })}
             </Text>
+          </View>
+          <View style={styles.cardBottom}>
+            <CompanyStack tour={tour} size={22} />
+            <PriceTag value={tour.priceKzt} />
           </View>
         </View>
       </Pressable>
@@ -170,69 +234,113 @@ const shadow = {
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.background },
-  content: { padding: 16, gap: 16, paddingBottom: 32 },
+  content: { padding: 16, gap: 18 },
   top: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  brand: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   topActions: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  brandText: { fontSize: 22, fontWeight: '800', color: colors.primaryDark, letterSpacing: -0.5 },
-  hello: { fontSize: 15, color: colors.muted, marginTop: -4 },
-  hero: { height: 210, borderRadius: radius.lg + 4, overflow: 'hidden', justifyContent: 'flex-end', backgroundColor: colors.primaryDark },
+  hello: { fontFamily: fonts.medium, fontSize: 16, color: colors.muted, marginTop: -6 },
+  pressed: { opacity: 0.85 },
+  hero: { height: 250, borderRadius: radius.lg + 8, justifyContent: 'space-between' },
+  heroBadge: {
+    alignSelf: 'flex-start',
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    margin: 14,
+    paddingHorizontal: 10,
+    paddingVertical: 5,
+    borderRadius: radius.pill,
+    backgroundColor: 'rgba(7,21,15,0.45)',
+  },
+  heroBadgeText: { fontFamily: fonts.medium, fontSize: 12, color: '#FFFFFF' },
   heroText: { padding: 18, gap: 6 },
-  heroTitle: { fontSize: 26, lineHeight: 30, fontWeight: '800', color: '#FFFFFF', letterSpacing: -0.5 },
-  heroSub: { fontSize: 14, lineHeight: 20, color: '#DCEBE3' },
+  heroTitle: { fontFamily: fonts.bold, fontSize: 28, lineHeight: 32, color: '#FFFFFF', letterSpacing: -0.6 },
+  heroSub: { fontFamily: fonts.regular, fontSize: 14, lineHeight: 20, color: '#E2EEE8' },
   heroButton: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 8,
     alignSelf: 'flex-start',
-    marginTop: 6,
-    paddingHorizontal: 16,
-    height: 40,
+    marginTop: 8,
+    paddingHorizontal: 18,
+    height: 44,
     borderRadius: radius.pill,
     backgroundColor: colors.accent,
   },
-  heroButtonText: { fontSize: 14, fontWeight: '700', color: '#FFFFFF' },
-  quickRow: { flexDirection: 'row', gap: 10 },
-  quick: {
-    flex: 1,
+  heroButtonText: { fontFamily: fonts.bold, fontSize: 15, color: '#FFFFFF' },
+  search: {
+    flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
-    paddingVertical: 14,
+    gap: 10,
+    height: 54,
+    paddingLeft: 16,
+    paddingRight: 7,
     backgroundColor: colors.card,
-    borderRadius: radius.lg,
+    borderRadius: radius.lg + 4,
+    ...shadow,
+    shadowOpacity: 0.06,
+  },
+  searchText: { fontFamily: fonts.regular, flex: 1, fontSize: 15, color: colors.placeholder },
+  searchIcon: {
+    width: 40,
+    height: 40,
+    borderRadius: 14,
+    backgroundColor: colors.primaryDark,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  bleed: { marginHorizontal: -16 },
+  sectionHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  section: { fontFamily: fonts.bold, fontSize: 20, color: colors.text, letterSpacing: -0.3, marginBottom: 12 },
+  link: { fontFamily: fonts.medium, fontSize: 14, color: colors.primary, marginBottom: 12 },
+  catRow: { paddingHorizontal: 16, gap: 14 },
+  cat: { alignItems: 'center', gap: 8 },
+  catPhoto: { width: 72, height: 72, borderRadius: 24, borderWidth: 3, borderColor: '#FFFFFF' },
+  catLabel: { fontFamily: fonts.medium, fontSize: 13, color: colors.text },
+  carouselContent: { paddingHorizontal: 16, gap: 14, paddingBottom: 12 },
+  card: { width: 250, backgroundColor: colors.card, borderRadius: radius.lg + 4, overflow: 'hidden', ...shadow },
+  cardImage: { height: 168, justifyContent: 'flex-end', padding: 12 },
+  cardLevel: { position: 'absolute', right: 12, top: 12 },
+  cardTitle: { fontFamily: fonts.bold, fontSize: 18, lineHeight: 22, color: '#FFFFFF' },
+  cardHeart: { position: 'absolute', left: 10, top: 10 },
+  cardBody: { padding: 12, gap: 8 },
+  cardMetaRow: { flexDirection: 'row', alignItems: 'center', gap: 5 },
+  cardBottom: { flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'space-between', gap: 8 },
+  cardDuration: { fontFamily: fonts.regular, fontSize: 13, color: colors.muted },
+  prepRow: { flexDirection: 'row', gap: 12 },
+  prepPress: { flex: 1, borderRadius: radius.lg + 4, ...shadow },
+  prep: { flex: 1, borderRadius: radius.lg + 4, padding: 14, minHeight: 176, justifyContent: 'space-between' },
+  prepBottom: { gap: 4, paddingRight: 34 },
+  prepArrow: {
+    position: 'absolute',
+    right: 12,
+    bottom: 12,
+    width: 28,
+    height: 28,
+    borderRadius: 14,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: 'rgba(255,255,255,0.22)',
+  },
+  prepArrowAccent: { backgroundColor: colors.accent },
+  prepIcon: {
+    width: 40,
+    height: 40,
+    borderRadius: 13,
+    backgroundColor: 'rgba(255,255,255,0.94)',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  prepTitleLight: { fontFamily: fonts.bold, fontSize: 15, color: '#FFFFFF' },
+  prepTextLight: { fontFamily: fonts.regular, fontSize: 12, lineHeight: 16, color: 'rgba(255,255,255,0.82)' },
+  partners: {
+    flexDirection: 'row',
+    gap: 10,
+    backgroundColor: colors.card,
+    borderRadius: radius.lg + 4,
+    padding: 14,
     ...shadow,
     shadowOpacity: 0.05,
   },
-  quickIcon: { width: 44, height: 44, borderRadius: 22, backgroundColor: colors.primarySoft, alignItems: 'center', justifyContent: 'center' },
-  quickLabel: { fontSize: 13, fontWeight: '600', color: colors.text },
-  sectionHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 4 },
-  section: { fontSize: 19, fontWeight: '800', color: colors.text, letterSpacing: -0.3 },
-  link: { fontSize: 14, fontWeight: '600', color: colors.primary },
-  carousel: { marginHorizontal: -16 },
-  carouselContent: { paddingHorizontal: 16, gap: 12, paddingBottom: 10 },
-  card: { width: 228, backgroundColor: colors.card, borderRadius: radius.lg, overflow: 'hidden', ...shadow },
-  pressed: { opacity: 0.88 },
-  cardImage: { height: 128, backgroundColor: colors.primaryDark },
-  price: {
-    position: 'absolute',
-    right: 10,
-    bottom: 10,
-    paddingHorizontal: 10,
-    paddingVertical: 4,
-    borderRadius: radius.pill,
-    backgroundColor: 'rgba(11,31,24,0.62)',
-  },
-  priceText: { fontSize: 13, fontWeight: '700', color: '#FFFFFF' },
-  cardHeart: { position: 'absolute', left: 10, top: 10 },
-  cardBody: { padding: 12, gap: 8 },
-  cardTitle: { fontSize: 16, fontWeight: '700', color: colors.text },
-  cardMeta: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  cardDuration: { fontSize: 13, color: colors.muted },
-  how: { backgroundColor: colors.card, borderRadius: radius.lg, padding: 16, gap: 16, ...shadow, shadowOpacity: 0.05 },
-  howRow: { flexDirection: 'row', alignItems: 'center', gap: 14 },
-  howIcon: { width: 40, height: 40, borderRadius: 20, backgroundColor: colors.primary, alignItems: 'center', justifyContent: 'center' },
-  howBody: { flex: 1, gap: 2 },
-  howTitle: { fontSize: 15, fontWeight: '700', color: colors.text },
-  howText: { fontSize: 13, lineHeight: 18, color: colors.muted },
-  note: { fontSize: 12, lineHeight: 18, color: colors.muted, textAlign: 'center' },
+  partner: { flex: 1, alignItems: 'center', gap: 6 },
+  partnerName: { fontFamily: fonts.medium, fontSize: 12, lineHeight: 15, color: colors.text, textAlign: 'center' },
 });

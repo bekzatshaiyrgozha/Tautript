@@ -22,3 +22,16 @@ export const colors = {
 };
 
 export const radius = { sm: 8, md: 12, lg: 16, pill: 999 };
+
+/**
+ * JUZ40 font family (Regular / Medium / Bold), loaded in app/_layout.tsx.
+ * Custom fonts don't follow fontWeight on iOS, so pick the weight with fontFamily instead.
+ */
+export const fonts = {
+  regular: 'Juz40-Regular',
+  medium: 'Juz40-Medium',
+  bold: 'Juz40-Bold',
+};
+
+/** Bottom space a tab screen leaves so the floating tab bar doesn't cover its last item. */
+export const TAB_BAR_SPACE = 100;

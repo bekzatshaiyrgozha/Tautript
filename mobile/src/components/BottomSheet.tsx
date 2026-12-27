@@ -3,7 +3,7 @@ import { Modal, Platform, Pressable, StyleSheet, Text, View, type ViewStyle } fr
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useI18n } from '../i18n';
-import { colors, radius } from '../theme';
+import { colors, radius, fonts } from '../theme';
 import { WebPortal } from './WebPortal';
 
 type Props = { visible: boolean; title: string; onClose: () => void; children: ReactNode };
@@ -52,5 +52,5 @@ const styles = StyleSheet.create({
     gap: 12,
   },
   handle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: colors.border },
-  title: { fontSize: 18, fontWeight: '700', color: colors.text },
+  title: { fontFamily: fonts.bold, fontSize: 18, color: colors.text },
 });

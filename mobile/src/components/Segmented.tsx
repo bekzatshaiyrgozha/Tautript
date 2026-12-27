@@ -1,6 +1,6 @@
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
-import { colors, radius } from '../theme';
+import { colors, radius, fonts } from '../theme';
 
 type Option<T extends string> = { value: T; label: string };
 
@@ -44,6 +44,6 @@ const styles = StyleSheet.create({
     borderColor: colors.border,
   },
   itemActive: { backgroundColor: colors.primary, borderColor: colors.primary },
-  text: { fontSize: 14, fontWeight: '600', color: colors.text },
+  text: { fontFamily: fonts.medium, fontSize: 14, color: colors.text },
   textActive: { color: '#FFFFFF' },
 });

@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { isOnboarded } from '../../state/onboarding';
 import { colors } from '../../theme';
 
-export const unstable_settings = { initialRouteName: 'login' };
+export const unstable_settings = { anchor: 'login' };
 
 export default function AuthLayout() {
   // First launch: show the onboarding once, then always go to sign-in
@@ -22,7 +22,7 @@ export default function AuthLayout() {
 
   return (
     <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.card } }}>
-      <Stack.Screen name="onboarding" />
+      <Stack.Screen name="onboarding" options={{ contentStyle: { backgroundColor: colors.primaryDark } }} />
       <Stack.Screen name="login" />
       <Stack.Screen name="register" />
       <Stack.Screen name="forgot" />

@@ -9,7 +9,7 @@ import { LevelChip } from '../../components/LevelChip';
 import { getMountain } from '../../data/mountains';
 import { getRoute } from '../../data/routes';
 import { useI18n } from '../../i18n';
-import { colors, radius } from '../../theme';
+import { colors, radius, fonts } from '../../theme';
 
 export default function RouteScreen() {
   const { t, loc, num, duration, season } = useI18n();
@@ -123,8 +123,8 @@ function StatTile({ icon, label, value }: { icon: keyof typeof Ionicons.glyphMap
 const styles = StyleSheet.create({
   content: { padding: 16, gap: 16, paddingBottom: 32 },
   titleRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12 },
-  title: { flex: 1, fontSize: 24, fontWeight: '700', color: colors.text },
-  summary: { fontSize: 15, lineHeight: 22, color: colors.muted },
+  title: { fontFamily: fonts.bold, flex: 1, fontSize: 24, color: colors.text },
+  summary: { fontFamily: fonts.regular, fontSize: 15, lineHeight: 22, color: colors.muted },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 12 },
   tile: {
     width: '47%',
@@ -136,8 +136,8 @@ const styles = StyleSheet.create({
     padding: 14,
     gap: 4,
   },
-  tileValue: { fontSize: 17, fontWeight: '700', color: colors.text },
-  tileLabel: { fontSize: 13, color: colors.muted },
+  tileValue: { fontFamily: fonts.bold, fontSize: 17, color: colors.text },
+  tileLabel: { fontFamily: fonts.regular, fontSize: 13, color: colors.muted },
   mountainLink: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -146,7 +146,7 @@ const styles = StyleSheet.create({
     borderRadius: radius.md,
     padding: 14,
   },
-  mountainLinkText: { flex: 1, fontSize: 15, fontWeight: '600', color: colors.primary },
+  mountainLinkText: { fontFamily: fonts.medium, flex: 1, fontSize: 15, color: colors.primary },
   weather: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -159,8 +159,8 @@ const styles = StyleSheet.create({
     padding: 14,
   },
   weatherText: { flex: 1, gap: 2 },
-  weatherTitle: { fontSize: 15, fontWeight: '600', color: colors.text },
-  section: { fontSize: 18, fontWeight: '700', color: colors.text },
+  weatherTitle: { fontFamily: fonts.medium, fontSize: 15, color: colors.text },
+  section: { fontFamily: fonts.bold, fontSize: 18, color: colors.text },
   sectionRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   stage: { flexDirection: 'row', gap: 12 },
   stageRail: { alignItems: 'center', width: 16 },
@@ -168,7 +168,7 @@ const styles = StyleSheet.create({
   dotLast: { backgroundColor: colors.primary },
   line: { flex: 1, width: 2, backgroundColor: colors.border, marginVertical: 2 },
   stageBody: { flex: 1, paddingBottom: 18 },
-  stageName: { fontSize: 16, fontWeight: '600', color: colors.text },
+  stageName: { fontFamily: fonts.medium, fontSize: 16, color: colors.text },
   card: {
     backgroundColor: colors.card,
     borderRadius: radius.lg,
@@ -178,7 +178,7 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
   },
   gearRow: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 10 },
-  gearText: { flex: 1, fontSize: 15, color: colors.text },
+  gearText: { fontFamily: fonts.regular, flex: 1, fontSize: 15, color: colors.text },
   gearDone: { color: colors.muted, textDecorationLine: 'line-through' },
-  muted: { fontSize: 14, color: colors.muted },
+  muted: { fontFamily: fonts.regular, fontSize: 14, color: colors.muted },
 });

@@ -1,26 +1,33 @@
 {
-  "generatedAt": "2026-12-03T08:09:04",
+  "generatedAt": "2026-12-26T23:37:47",
   "sources": [
     {
       "id": "azimut",
       "name": "Azimut Travel",
       "site": "https://azimut-travel.kz",
       "ok": true,
-      "count": 10
+      "count": 15
     },
     {
       "id": "algri",
       "name": "Algri Travel",
       "site": "https://algritravel.kz",
       "ok": true,
-      "count": 4
+      "count": 7
     },
     {
       "id": "monte",
       "name": "Monte",
       "site": "https://mnt.kz",
       "ok": true,
-      "count": 4
+      "count": 14
+    },
+    {
+      "id": "toor",
+      "name": "toor.kz",
+      "site": "https://toor.kz",
+      "ok": true,
+      "count": 32
     }
   ],
   "offers": [
@@ -31,7 +38,8 @@
       "url": "https://azimut-travel.kz/tury-vyhodnogo-dnya-iz-almaty#wd-tour-almaty-lakes-3days",
       "destinations": [
         "kolsai",
-        "charyn"
+        "charyn",
+        "shymbulak"
       ],
       "priceKzt": 62000,
       "priceNote": "perPerson",
@@ -52,7 +60,8 @@
         "2026-11-27"
       ],
       "meetingPoint": "Абая, 50 · парковка цирка. Сбор 08:00 · выезд 08:15.",
-      "checkedAt": "2026-12-03",
+      "schedule": null,
+      "checkedAt": "2026-12-26",
       "id": "azimut-1"
     },
     {
@@ -83,7 +92,8 @@
         "2026-11-27"
       ],
       "meetingPoint": "Абая, 50 · парковка цирка. Сбор 20:00 · выезд 20:30.",
-      "checkedAt": "2026-12-03",
+      "schedule": null,
+      "checkedAt": "2026-12-26",
       "id": "azimut-2"
     },
     {
@@ -121,7 +131,8 @@
         "2026-11-30"
       ],
       "meetingPoint": "Абая, 50 · парковка цирка. Сбор 05:30 · выезд 06:00.",
-      "checkedAt": "2026-12-03",
+      "schedule": null,
+      "checkedAt": "2026-12-26",
       "id": "azimut-3"
     },
     {
@@ -157,7 +168,8 @@
         "2026-11-28"
       ],
       "meetingPoint": "Абая, 50 · парковка цирка. Сбор 05:00 · выезд 05:20.",
-      "checkedAt": "2026-12-03",
+      "schedule": null,
+      "checkedAt": "2026-12-26",
       "id": "azimut-4"
     },
     {
@@ -220,8 +232,47 @@
         "2026-11-30"
       ],
       "meetingPoint": "Абая, 50 · парковка цирка. Сбор 05:00 · выезд 05:20.",
-      "checkedAt": "2026-12-03",
+      "schedule": null,
+      "checkedAt": "2026-12-26",
       "id": "azimut-5"
+    },
+    {
+      "company": "azimut",
+      "title": "Сити-тур: Медеу, Шымбулак и Кок-Тобе",
+      "description": "Медеу, горный курорт Шымбулак, Кок-Тобе и городская экскурсия.",
+      "url": "https://azimut-travel.kz/tury-vyhodnogo-dnya-iz-almaty#wd-tour-almaty-city",
+      "destinations": [
+        "shymbulak"
+      ],
+      "priceKzt": 32000,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "1 день · город и горы",
+      "dates": [
+        "2026-10-18",
+        "2026-10-20",
+        "2026-10-23",
+        "2026-10-25",
+        "2026-10-27",
+        "2026-10-30",
+        "2026-11-01",
+        "2026-11-03",
+        "2026-11-06",
+        "2026-11-08",
+        "2026-11-10",
+        "2026-11-13",
+        "2026-11-15",
+        "2026-11-17",
+        "2026-11-20",
+        "2026-11-22",
+        "2026-11-24",
+        "2026-11-27",
+        "2026-11-29"
+      ],
+      "meetingPoint": "Абая, 50 · парковка цирка. Сбор 08:00 · выезд 08:15.",
+      "schedule": null,
+      "checkedAt": "2026-12-26",
+      "id": "azimut-6"
     },
     {
       "company": "azimut",
@@ -246,8 +297,9 @@
         "2026-10-30"
       ],
       "meetingPoint": "Абая, 50 · парковка цирка. Сбор 08:00 · выезд 08:30.",
-      "checkedAt": "2026-12-03",
-      "id": "azimut-6"
+      "schedule": null,
+      "checkedAt": "2026-12-26",
+      "id": "azimut-7"
     },
     {
       "company": "azimut",
@@ -270,8 +322,9 @@
         "2026-10-31"
       ],
       "meetingPoint": "Место сбора подтвердите у менеджера · сбор 07:30, выезд 08:00.",
-      "checkedAt": "2026-12-03",
-      "id": "azimut-7"
+      "schedule": null,
+      "checkedAt": "2026-12-26",
+      "id": "azimut-8"
     },
     {
       "company": "azimut",
@@ -307,8 +360,9 @@
         "2026-11-30"
       ],
       "meetingPoint": "Абая, 50 · парковка цирка. Сбор 08:00 · выезд 08:30.",
-      "checkedAt": "2026-12-03",
-      "id": "azimut-8"
+      "schedule": null,
+      "checkedAt": "2026-12-26",
+      "id": "azimut-9"
     },
     {
       "company": "azimut",
@@ -331,8 +385,9 @@
         "2026-11-25"
       ],
       "meetingPoint": "Абая, 50 · парковка цирка. Сбор 04:30 · выезд 05:00.",
-      "checkedAt": "2026-12-03",
-      "id": "azimut-9"
+      "schedule": null,
+      "checkedAt": "2026-12-26",
+      "id": "azimut-10"
     },
     {
       "company": "azimut",
@@ -355,12 +410,141 @@
         "2026-11-28"
       ],
       "meetingPoint": "Место сбора подтвердите у менеджера · сбор 06:30, выезд 07:00.",
-      "checkedAt": "2026-12-03",
-      "id": "azimut-10"
+      "schedule": null,
+      "checkedAt": "2026-12-26",
+      "id": "azimut-11"
+    },
+    {
+      "company": "azimut",
+      "title": "Kolsay Prestige",
+      "description": "Новогодний пакет в отеле Kolsay Prestige: две ночи проживания, праздничный банкет и шоу 31 декабря, трёхразовое питание 1 января и завтрак 2 января.",
+      "url": "https://azimut-travel.kz/novogodnie-i-zimnie-tury#ny-card-prestige",
+      "destinations": [
+        "kolsai"
+      ],
+      "priceKzt": 180000,
+      "priceNote": "perPerson",
+      "days": 3,
+      "durationLabel": "3 дня / 2 ночи",
+      "dates": [
+        "2026-12-31"
+      ],
+      "meetingPoint": null,
+      "schedule": null,
+      "checkedAt": "2026-12-26",
+      "id": "azimut-12"
+    },
+    {
+      "company": "azimut",
+      "title": "Кольсай, Кайынды и 3 каньона",
+      "description": "Тур из Алматы: две ночи в гостевых домах Саты, новогодний ужин и шоу, озёра Кольсай и Кайынды, Чёрный каньон, Куртогай и Долина замков. Транспорт, экскурсии и питание по программе включены.",
+      "url": "https://azimut-travel.kz/novogodnie-i-zimnie-tury#ny-card-kolsay",
+      "destinations": [
+        "kolsai",
+        "charyn"
+      ],
+      "priceKzt": 75000,
+      "priceNote": "perPerson",
+      "days": 3,
+      "durationLabel": "3 дня / 2 ночи",
+      "dates": [
+        "2026-12-31"
+      ],
+      "meetingPoint": null,
+      "schedule": null,
+      "checkedAt": "2026-12-26",
+      "id": "azimut-13"
+    },
+    {
+      "company": "azimut",
+      "title": "Красная планета Богутты — джип-тур",
+      "url": "https://azimut-travel.kz/krasnaya-planeta-bogutty",
+      "destinations": [
+        "bogutty"
+      ],
+      "priceKzt": 31500,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": null,
+      "dates": [
+        "2027-04-23",
+        "2027-04-30",
+        "2027-05-07",
+        "2027-05-14"
+      ],
+      "description": null,
+      "meetingPoint": null,
+      "schedule": null,
+      "checkedAt": "2026-12-26",
+      "id": "azimut-14"
+    },
+    {
+      "company": "azimut",
+      "title": "Тур на Чарынский каньон",
+      "url": "https://azimut-travel.kz/charynskij-kanon-dolina-zamkov",
+      "destinations": [
+        "charyn"
+      ],
+      "priceKzt": 33500,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": null,
+      "dates": [
+        "2027-04-22",
+        "2027-04-29"
+      ],
+      "description": null,
+      "meetingPoint": null,
+      "schedule": null,
+      "checkedAt": "2026-12-26",
+      "id": "azimut-15"
     },
     {
       "company": "algri",
-      "title": "Туры в Чарын",
+      "title": "Озёра Кольсай и Каинды + каньоны Чарына",
+      "description": "Двухдневный тур: озёра, каньоны и «торчащие ели»",
+      "url": "https://algritravel.kz/kolsayskie_ozera",
+      "destinations": [
+        "kolsai",
+        "charyn"
+      ],
+      "priceKzt": 30000,
+      "priceNote": "perPerson",
+      "days": 2,
+      "durationLabel": "2 дня",
+      "dates": [],
+      "schedule": "нет набора",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "algri-1"
+    },
+    {
+      "company": "algri",
+      "title": "Кольсай и Каинды",
+      "description": "Тур к горным озерам и «затонувшему лесу»",
+      "url": "https://algritravel.kz/kolsaj-kaindy-s-zaezdom-na-smotrovuyu-chernogo-kanona-1-den",
+      "destinations": [
+        "kolsai"
+      ],
+      "priceKzt": 14000,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "1 день",
+      "dates": [
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-28",
+        "2026-11-29"
+      ],
+      "schedule": null,
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "algri-2"
+    },
+    {
+      "company": "algri",
+      "title": "Чарынский каньон. Долина замков и Куртогай",
+      "description": "Чарынский каньон: максимум впечатлений за 1 день",
       "url": "https://algritravel.kz/charynskiy_kanon",
       "destinations": [
         "charyn"
@@ -375,13 +559,15 @@
         "2026-11-28",
         "2026-11-29"
       ],
+      "schedule": null,
       "meetingPoint": null,
-      "checkedAt": "2026-12-03",
-      "id": "algri-1"
+      "checkedAt": "2026-12-26",
+      "id": "algri-3"
     },
     {
       "company": "algri",
-      "title": "Тур на озеро Иссык и Тургень",
+      "title": "Иссык и водопад Медвежий в Тургене",
+      "description": "Экскурсия легкого уровня физподготовки - пикник у озера и живописный путь на водопад",
       "url": "https://algritravel.kz/ozero_issyk",
       "destinations": [
         "turgen"
@@ -396,13 +582,15 @@
         "2026-11-28",
         "2026-11-29"
       ],
+      "schedule": null,
       "meetingPoint": null,
-      "checkedAt": "2026-12-03",
-      "id": "algri-2"
+      "checkedAt": "2026-12-26",
+      "id": "algri-4"
     },
     {
       "company": "algri",
-      "title": "Тур на плато Ассы и водопад Медвежий",
+      "title": "Плато Ассы + водопад Медвежий в Тургене",
+      "description": "Экскурсия легкого уровня физподготовки - бескрайнее плато Ассы и живописный путь на водопад",
       "url": "https://algritravel.kz/plato-assy-vodopad-medvezhij-1-den",
       "destinations": [
         "turgen"
@@ -417,30 +605,46 @@
         "2026-11-28",
         "2026-11-29"
       ],
+      "schedule": null,
       "meetingPoint": null,
-      "checkedAt": "2026-12-03",
-      "id": "algri-3"
+      "checkedAt": "2026-12-26",
+      "id": "algri-5"
     },
     {
       "company": "algri",
-      "title": "Тур Кольсай и Каинды (2 дня)",
-      "url": "https://algritravel.kz/kolsayskie_ozera",
+      "title": "Кайракский водопад(16 км пешком в обе стороны)",
+      "description": "Поездка, поход к водопаду",
+      "url": "https://algritravel.kz/tury_vyhodnogo_dnya",
       "destinations": [
-        "kolsai"
+        "turgen"
       ],
-      "priceKzt": 30000,
+      "priceKzt": 11000,
       "priceNote": "perPerson",
-      "days": 2,
-      "durationLabel": "2 дн.",
-      "dates": [
-        "2026-06-05",
-        "2026-06-12",
-        "2026-06-19",
-        "2026-06-26"
-      ],
+      "days": 1,
+      "durationLabel": "1 день",
+      "dates": [],
+      "schedule": "Ближайший тур весной",
       "meetingPoint": null,
-      "checkedAt": "2026-12-03",
-      "id": "algri-4"
+      "checkedAt": "2026-12-26",
+      "id": "algri-6"
+    },
+    {
+      "company": "algri",
+      "title": "Красные горы Богуты",
+      "description": null,
+      "url": "https://algritravel.kz/tury_vyhodnogo_dnya",
+      "destinations": [
+        "bogutty"
+      ],
+      "priceKzt": 14000,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "1 день",
+      "dates": [],
+      "schedule": "нет набора",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "algri-7"
     },
     {
       "company": "monte",
@@ -454,8 +658,10 @@
       "days": 1,
       "durationLabel": "7-8 часов",
       "dates": [],
+      "schedule": "Индивидуальный поход с гидом",
+      "description": null,
       "meetingPoint": null,
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-26",
       "id": "monte-1"
     },
     {
@@ -470,9 +676,47 @@
       "days": 1,
       "durationLabel": "5-7 часов",
       "dates": [],
+      "schedule": "Индивидуальный поход с гидом",
+      "description": null,
       "meetingPoint": null,
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-26",
       "id": "monte-2"
+    },
+    {
+      "company": "monte",
+      "title": "Скалы Три брата и Кок-Жайляу в горах Заилийского Алатау Алматы",
+      "url": "https://mnt.kz/tri-brata",
+      "destinations": [
+        "kok-zhailau"
+      ],
+      "priceKzt": 13000,
+      "priceNote": "group:9",
+      "days": 1,
+      "durationLabel": "8-10 часов",
+      "dates": [],
+      "schedule": "Индивидуальный поход с гидом",
+      "description": null,
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "monte-3"
+    },
+    {
+      "company": "monte",
+      "title": "Пик Кумбель - поход выходного дня на высоту 3200 через Кок-Жайляу и Три брата",
+      "url": "https://mnt.kz/pik-kumbel",
+      "destinations": [
+        "kok-zhailau"
+      ],
+      "priceKzt": 13000,
+      "priceNote": "group:9",
+      "days": 1,
+      "durationLabel": "10-12 часов",
+      "dates": [],
+      "schedule": "Индивидуальный поход с гидом",
+      "description": null,
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "monte-4"
     },
     {
       "company": "monte",
@@ -486,9 +730,11 @@
       "days": 1,
       "durationLabel": "6-7 часов",
       "dates": [],
+      "schedule": "Индивидуальный поход с гидом",
+      "description": null,
       "meetingPoint": null,
-      "checkedAt": "2026-12-03",
-      "id": "monte-3"
+      "checkedAt": "2026-12-26",
+      "id": "monte-5"
     },
     {
       "company": "monte",
@@ -502,9 +748,717 @@
       "days": 2,
       "durationLabel": "2 дня",
       "dates": [],
+      "schedule": "Индивидуальный поход с гидом",
+      "description": null,
       "meetingPoint": null,
-      "checkedAt": "2026-12-03",
-      "id": "monte-4"
+      "checkedAt": "2026-12-26",
+      "id": "monte-6"
+    },
+    {
+      "company": "monte",
+      "title": "Кольсай, Каинды Чарын - однодневный тур на самые красивые озера близ Алматы",
+      "url": "https://mnt.kz/kolsai-kaindy-sharyn",
+      "destinations": [
+        "kolsai",
+        "charyn"
+      ],
+      "priceKzt": 13000,
+      "priceNote": "group:9",
+      "days": 1,
+      "durationLabel": "12-14 часов",
+      "dates": [],
+      "schedule": "Индивидуальный поход с гидом",
+      "description": null,
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "monte-7"
+    },
+    {
+      "company": "monte",
+      "title": "Зимний тур на озера Кольсай",
+      "url": "https://mnt.kz/zimniy-kolsai",
+      "destinations": [
+        "kolsai"
+      ],
+      "priceKzt": 42800,
+      "priceNote": "perPerson",
+      "days": 2,
+      "durationLabel": "2 дня",
+      "dates": [],
+      "schedule": null,
+      "description": null,
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "monte-8"
+    },
+    {
+      "company": "monte",
+      "title": "Чарынский каньон, поход по кольцу Айдахара Алматы",
+      "url": "https://mnt.kz/sharyn-aidahar",
+      "destinations": [
+        "charyn"
+      ],
+      "priceKzt": 13000,
+      "priceNote": "group:9",
+      "days": 1,
+      "durationLabel": "10 часов",
+      "dates": [],
+      "schedule": "Индивидуальный поход с гидом",
+      "description": null,
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "monte-9"
+    },
+    {
+      "company": "monte",
+      "title": "Пик Чимбулачка в горах Алматы высотой 3450 метров с Талгарского перевала курорта Шымбулак",
+      "url": "https://mnt.kz/pik-chimbulachka",
+      "destinations": [
+        "shymbulak"
+      ],
+      "priceKzt": 13000,
+      "priceNote": "group:9",
+      "days": 1,
+      "durationLabel": "5 часов",
+      "dates": [],
+      "schedule": "Индивидуальный поход с гидом",
+      "description": null,
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "monte-11"
+    },
+    {
+      "company": "monte",
+      "title": "Озеро Титова в ущелье Горельник, поход с гидом Монте Алматы",
+      "url": "https://mnt.kz/ozera-titova",
+      "destinations": [
+        "titov"
+      ],
+      "priceKzt": 13000,
+      "priceNote": "group:9",
+      "days": 1,
+      "durationLabel": "10 часов",
+      "dates": [],
+      "schedule": "Индивидуальный поход с гидом",
+      "description": null,
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "monte-12"
+    },
+    {
+      "company": "monte",
+      "title": "Поход на озера и перевал Титова",
+      "url": "https://mnt.kz/pereval-titova",
+      "destinations": [
+        "titov"
+      ],
+      "priceKzt": 29000,
+      "priceNote": "group:9",
+      "days": 2,
+      "durationLabel": "2 дня",
+      "dates": [],
+      "schedule": "Индивидуальный поход с гидом",
+      "description": null,
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "monte-13"
+    },
+    {
+      "company": "monte",
+      "title": "Поход на Казачьи озера в Каскеленском ущелье, двухдневный поход.",
+      "url": "https://mnt.kz/kazachi-ozera",
+      "destinations": [
+        "kazachi-ozera"
+      ],
+      "priceKzt": 29000,
+      "priceNote": "group:9",
+      "days": 2,
+      "durationLabel": "2 дня",
+      "dates": [],
+      "schedule": "Индивидуальный поход с гидом",
+      "description": null,
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "monte-14"
+    },
+    {
+      "company": "toor",
+      "title": "Кольсайские озёра + Каинды",
+      "description": "За два дня вы увидите жемчужины Северного Тянь-Шаня: Нижнее и Среднее озёра Кольсай и затопленный лес Каинды. Маршрут продуман так, чтобы не спеша насладиться видами, переночевать на турбазе и вернуться в Алматы с полными картами памяти.",
+      "url": "https://toor.kz/tury/kolsajskie-ozera/",
+      "destinations": [
+        "kolsai"
+      ],
+      "priceKzt": 39900,
+      "priceNote": "perPerson",
+      "days": 2,
+      "durationLabel": "2 дня / 1 ночь",
+      "dates": [],
+      "schedule": "Пт, Сб, Вс",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-1"
+    },
+    {
+      "company": "toor",
+      "title": "Кольсай за один день",
+      "description": "За один день вы увидите жемчужину Северного Тянь-Шаня — озеро Кольсай. Маршрут пролегает через живописные каньоны и ущелья, а бирюзовая вода озера не оставит равнодушным. Идеально для тех, кто хочет отдохнуть от города без ночёвки.",
+      "url": "https://toor.kz/tury/kolsaj-odnodnevnyj/",
+      "destinations": [
+        "kolsai"
+      ],
+      "priceKzt": 21900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "15 часов",
+      "dates": [],
+      "schedule": "Сб, Вс",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-2"
+    },
+    {
+      "company": "toor",
+      "title": "Затопленный лес — озеро Каинды",
+      "description": "Отправляемся на джипах к загадочному озеру Каинды, где из бирюзовой воды торчат стволы затопленного елового леса. Маршрут пролегает через Кунгей Алатау, а на обратном пути — остановка на Чарынском каньоне. Тур для тех, кто хочет увидеть одно из самых необычных озёр Казахстана.",
+      "url": "https://toor.kz/tury/kaindy-ozero/",
+      "destinations": [
+        "kolsai",
+        "charyn"
+      ],
+      "priceKzt": 23900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "14 часов",
+      "dates": [],
+      "schedule": "Сб, Вс",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-3"
+    },
+    {
+      "company": "toor",
+      "title": "Три Кольсайских озера — трек",
+      "description": "Четыре дня пешего трека по живописным тропам Кунгей Алатау. Вы увидите Нижнее, Среднее и Верхнее Кольсайские озера, подниметесь к озеру Каинды и заночуете в уютных гостевых домах.",
+      "url": "https://toor.kz/tury/kolsaj-3-ozera/",
+      "destinations": [
+        "kolsai"
+      ],
+      "priceKzt": 69900,
+      "priceNote": "perPerson",
+      "days": 4,
+      "durationLabel": "4 дня / 3 ночи",
+      "dates": [],
+      "schedule": "По расписанию",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-4"
+    },
+    {
+      "company": "toor",
+      "title": "Чарынский каньон — Долина замков",
+      "description": "За один день вы увидите четыре каньона реки Чарын: Долину замков, Урочище Куртогай, Красный и Чёрный каньоны. Едем на комфортабельном внедорожнике по бездорожью — никакой толпы, только природа и адреналин.",
+      "url": "https://toor.kz/tury/charynskij-kanyon/",
+      "destinations": [
+        "charyn"
+      ],
+      "priceKzt": 14900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "12 часов",
+      "dates": [],
+      "schedule": "Ежедневно, выезд 07:00",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-5"
+    },
+    {
+      "company": "toor",
+      "title": "Горячие источники + Чарын",
+      "description": "За один уикенд вы успеете и искупаться в термальных источниках, и покорить четыре каньона Чарына. Маршрут продуман так, чтобы вы получили максимум впечатлений без лишней спешки.",
+      "url": "https://toor.kz/tury/goryachie-istochniki/",
+      "destinations": [
+        "charyn"
+      ],
+      "priceKzt": 18900,
+      "priceNote": "perPerson",
+      "days": 2,
+      "durationLabel": "2 дня / 1 ночь",
+      "dates": [],
+      "schedule": "Сб, Вс",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-6"
+    },
+    {
+      "company": "toor",
+      "title": "Чарын для семьи с детьми",
+      "description": "Отправляйтесь в джип-тур по четырем каньонам реки Чарын — идеальный вариант для семей с детьми. Маршрут адаптирован для юных путешественников: короткие прогулки, живописные смотровые площадки и пикник на природе. Вас ждут Красный каньон, Долина Замков и другие локации, которые впечатлят и взрослых, и детей.",
+      "url": "https://toor.kz/tury/charyn-deti/",
+      "destinations": [
+        "charyn"
+      ],
+      "priceKzt": 16900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "12 часов",
+      "dates": [],
+      "schedule": "Сб, Вс",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-7"
+    },
+    {
+      "company": "toor",
+      "title": "Чарын + Чёрный каньон с ночёвкой",
+      "description": "Увидеть четыре каньона реки Чарын, заночевать под звёздами и исследовать Чёрный каньон — всё на мощном внедорожнике. За два дня вы проедете по каньонам реки Чарын, где каждый поворот открывает новые краски и формы.",
+      "url": "https://toor.kz/tury/charyn-2dnya/",
+      "destinations": [
+        "charyn"
+      ],
+      "priceKzt": 36900,
+      "priceNote": "perPerson",
+      "days": 2,
+      "durationLabel": "2 дня / 1 ночь",
+      "dates": [],
+      "schedule": "Сб",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-8"
+    },
+    {
+      "company": "toor",
+      "title": "Чарынский каньон: прогулка по Долине замков",
+      "description": "Увидите красные скалы Долины замков, пройдете по дну каньона и сделаете кадры, от которых захватывает дух. Маршрут из Алматы на комфортабельном внедорожнике — всего за один день.",
+      "url": "https://toor.kz/tury/charynskij-kanon-progulka-po-doline-zamkov/",
+      "destinations": [
+        "charyn"
+      ],
+      "priceKzt": 59881,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "12 ч.",
+      "dates": [],
+      "schedule": "Вт, Чт, Сб — выезд 06:00",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-9"
+    },
+    {
+      "company": "toor",
+      "title": "5-дневный тур по Алматы и Алматинской области",
+      "description": "За пять дней вы увидите главные достопримечательности Алматы и живописные места области: Чарынский каньон, Кольсайские озёра, Большое Алматинское озеро. Маршрут насыщенный, но с комфортными переездами и ночёвками в гостиницах.",
+      "url": "https://toor.kz/tury/5-dnevnyj-tur-po-almaty-i-almatinskoj-oblasti/",
+      "destinations": [
+        "kolsai",
+        "charyn",
+        "bao"
+      ],
+      "priceKzt": 167983,
+      "priceNote": "perPerson",
+      "days": 5,
+      "durationLabel": "5 дней, 4 ночи",
+      "dates": [],
+      "schedule": "Пн, Ср, Пт — старт в 09:00",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-10"
+    },
+    {
+      "company": "toor",
+      "title": "Большое Алматинское озеро (БАО)",
+      "description": "Поездка к жемчужине Заилийского Алатау — Большому Алматинскому озеру. Вы проедете по живописному ущелью, увидите панорамы гор и бирюзовую гладь водоёма на высоте 2511 метров. Маршрут доступен ежедневно и подходит для любого возраста.",
+      "url": "https://toor.kz/tury/bolshoe-almatinskoe-ozero/",
+      "destinations": [
+        "bao"
+      ],
+      "priceKzt": 11900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "6–7 часов",
+      "dates": [],
+      "schedule": "Ежедневно",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-11"
+    },
+    {
+      "company": "toor",
+      "title": "Пеший поход к Большому Алматинскому озеру в мини-группе",
+      "description": "Однодневный пеший поход к Большому Алматинскому озеру (БАО) из Алматы. Вы пройдёте по живописной тропе вдоль горной реки, увидите бирюзовую гладь озера на высоте 2511 м и насладитесь видами Заилийского Алатау. Тур подходит для новичков и опытных туристов.",
+      "url": "https://toor.kz/tury/peshij-pohod-k-bolshomu-almatinskomu-ozeru-v-mini/",
+      "destinations": [
+        "bao"
+      ],
+      "priceKzt": 45511,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "7 ч.",
+      "dates": [],
+      "schedule": "Ср, Сб, Вс — выезд 07:00",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-12"
+    },
+    {
+      "company": "toor",
+      "title": "БАО + космостанция на джипе",
+      "description": "Отправляйтесь на внедорожнике к высокогорному Большому Алматинскому озеру и заброшенной космической станции. Увидите панорамы Тянь-Шаня, ледники и уникальные сооружения времён СССР.",
+      "url": "https://toor.kz/tury/bao-dzhip-kosmostanciya/",
+      "destinations": [
+        "bao"
+      ],
+      "priceKzt": 24900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "8 часов",
+      "dates": [],
+      "schedule": "Ежедневно",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-13"
+    },
+    {
+      "company": "toor",
+      "title": "БАО пешком — лёгкий трекинг",
+      "description": "Прогуляемся по Большому Алматинскому ущелью до плотины и озера. Маршрут несложный, подходит новичкам — виды на горы и водопады запомнятся надолго.",
+      "url": "https://toor.kz/tury/bao-peshij/",
+      "destinations": [
+        "bao"
+      ],
+      "priceKzt": 10900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "8 часов",
+      "dates": [],
+      "schedule": "Сб, Вс",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-14"
+    },
+    {
+      "company": "toor",
+      "title": "Плато Асы, водопад и озеро Иссык в мини-группе",
+      "description": "За один день вы увидите сразу три жемчужины Заилийского Алатау: живописное плато Асы, шумный водопад и бирюзовое озеро Иссык. Маршрут продуман так, чтобы вы успели насладиться природой, сделать сотни фото и вернуться в город к вечеру.",
+      "url": "https://toor.kz/tury/plato-asy-vodopad-i-ozero-issyk-v-mini-gruppe/",
+      "destinations": [
+        "turgen"
+      ],
+      "priceKzt": 37064,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "10 ч.",
+      "dates": [],
+      "schedule": "Ср, Сб и Вс — выезд 07:00",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-15"
+    },
+    {
+      "company": "toor",
+      "title": "Плато Ассы: обсерватория и Тургеньский водопад",
+      "description": "Проведите день в горах Заилийского Алатау: посетите высокогорную обсерваторию, увидите Тургеньский водопад и попробуете сыр на ферме. Идеальный формат для тех, кто хочет за один день увидеть космос, водопады и казахскую кухню.",
+      "url": "https://toor.kz/tury/plato-assy-observatoriya-i-turgenskij-vodopad/",
+      "destinations": [
+        "turgen"
+      ],
+      "priceKzt": 34695,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "11 ч.",
+      "dates": [],
+      "schedule": "Ср, Сб и Вс — выезд 07:00",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-16"
+    },
+    {
+      "company": "toor",
+      "title": "Тургенские водопады и форель",
+      "description": "Проведите день на свежем воздухе: сначала прогулка к каскадам Тургенских водопадов, а затем обед с дегустацией форели на сыроферме. Маршрут идеален для активного отдыха без долгих переездов — всего 1,5 часа от Алматы.",
+      "url": "https://toor.kz/tury/turgen-vodopady/",
+      "destinations": [
+        "turgen"
+      ],
+      "priceKzt": 12900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "10 часов",
+      "dates": [],
+      "schedule": "Сб, Вс",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-17"
+    },
+    {
+      "company": "toor",
+      "title": "Велотур по Тургеньскому ущелью",
+      "description": "Двадцать пять километров по грунтовке вдоль реки Тургень: еловый лес, водопады и подъём к альпийским лугам. Велосипед, шлем и машина сопровождения включены, механик едет с группой.",
+      "url": "https://toor.kz/tury/velotur-turgen/",
+      "destinations": [
+        "turgen"
+      ],
+      "priceKzt": 32010,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "1 день, 25 км",
+      "dates": [],
+      "schedule": "Май–сентябрь, по субботам",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-18"
+    },
+    {
+      "company": "toor",
+      "title": "Рафтинг по реке Тургень",
+      "description": "Четыре километра порогов в Тургеньском ущелье, два спуска и отдых на поляне у воды. Вторая категория сложности, новичкам можно.",
+      "url": "https://toor.kz/tury/splav-po-turgenu/",
+      "destinations": [
+        "turgen"
+      ],
+      "priceKzt": 13580,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "9–10 часов",
+      "dates": [],
+      "schedule": "Июль–август",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-19"
+    },
+    {
+      "company": "toor",
+      "title": "Тургенский водопад, форель и музей Золотого человека",
+      "description": "За один день вы увидите каскадный водопад в ущелье Тургень, попробуете свежую форель на сыроферме и прикоснётесь к истории в музее Золотого человека. Маршрут из Алматы насыщенный, но без спешки — идеально для выходного.",
+      "url": "https://toor.kz/tury/turgenskij-vodopad-forel-i-muzej-zolotogo-chelovek/",
+      "destinations": [
+        "turgen"
+      ],
+      "priceKzt": 24078,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "4 ч.",
+      "dates": [],
+      "schedule": "Ежедневно, старт 09:00 и 14:00",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-20"
+    },
+    {
+      "company": "toor",
+      "title": "Поющий бархан и Тамгалы-Тас",
+      "description": "За один день вы увидите знаменитый Поющий бархан в национальном парке Алтын-Эмель и древние петроглифы урочища Тамгалы-Тас. Маршрут проложен по бездорожью на комфортабельных внедорожниках — вас ждут песчаные дюны, скальные рисунки и степные пейзажи.",
+      "url": "https://toor.kz/tury/poyushij-barhan/",
+      "destinations": [
+        "altyn-emel"
+      ],
+      "priceKzt": 17900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "13 часов",
+      "dates": [],
+      "schedule": "Сб",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-21"
+    },
+    {
+      "company": "toor",
+      "title": "Джип-тур Алтын-Эмель — 3 дня",
+      "description": "Отправляйтесь в трёхдневное приключение по национальному парку Алтын-Эмель. Проедете на джипах к Поющему бархану, увидите горы Актау и Катутау, встретите закат в степи. Тур сочетает активный отдых, ночёвки в кемпинге и дикую природу.",
+      "url": "https://toor.kz/tury/altyn-emel-dzhip/",
+      "destinations": [
+        "altyn-emel"
+      ],
+      "priceKzt": 54900,
+      "priceNote": "perPerson",
+      "days": 3,
+      "durationLabel": "3 дня / 2 ночи",
+      "dates": [],
+      "schedule": "По расписанию",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-22"
+    },
+    {
+      "company": "toor",
+      "title": "Поющий бархан и горы Актау-Катутау",
+      "description": "За один день вы увидите сразу два чуда природы: знаменитый Поющий бархан в национальном парке Алтын-Эмель и разноцветные горы Актау-Катутау. Маршрут проходит на комфортабельном внедорожнике, а возвращение в Алматы — к вечеру.",
+      "url": "https://toor.kz/tury/poyuschij-barhan-i-gory-aktau-katutau/",
+      "destinations": [
+        "altyn-emel"
+      ],
+      "priceKzt": 45900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "12 ч.",
+      "dates": [],
+      "schedule": "Сб, Вс — выезд 06:00",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-23"
+    },
+    {
+      "company": "toor",
+      "title": "Поездка на Медеу и Шымбулак в мини-группе",
+      "description": "Всего за 3 часа вы побываете на знаменитом высокогорном катке Медеу и подниметесь на лыжный курорт Шымбулак. Мини-группа до 8 человек, комфортный трансфер и свободное время на каждой точке.",
+      "url": "https://toor.kz/tury/poezdka-na-medeo-i-shymbulak-v-mini-gruppe/",
+      "destinations": [
+        "shymbulak"
+      ],
+      "priceKzt": 17274,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "3 ч.",
+      "dates": [],
+      "schedule": "Ежедневно, время по запросу",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-24"
+    },
+    {
+      "company": "toor",
+      "title": "Медеу и Шымбулак — канатка над Алматы",
+      "description": "Поднимитесь по канатной дороге от Медеу до Шымбулака, минуя 4,5 км над ущельем. За 5 часов вы увидите ледник, панораму Заилийского Алатау и сможете пройтись по горным тропам. Тур подходит для всех, кто хочет быстро оказаться в горах без длительных переходов.",
+      "url": "https://toor.kz/tury/shymbulak-medeu/",
+      "destinations": [
+        "shymbulak"
+      ],
+      "priceKzt": 9900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "5 часов",
+      "dates": [],
+      "schedule": "Ежедневно",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-25"
+    },
+    {
+      "company": "toor",
+      "title": "Медеу и Кок-Тобе — семейный день",
+      "description": "Проведите выходные с детьми на свежем воздухе: сначала посетите знаменитый высокогорный каток Медеу, а затем поднимитесь на канатной дороге на Кок-Тобе. Вас ждут панорамы Алматы, аттракционы и уютное кафе.",
+      "url": "https://toor.kz/tury/medeu-koktobe-deti/",
+      "destinations": [
+        "shymbulak"
+      ],
+      "priceKzt": 8900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "5 часов",
+      "dates": [],
+      "schedule": "Ежедневно",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-26"
+    },
+    {
+      "company": "toor",
+      "title": "Гора Слониха в Медеуском ущелье",
+      "description": "Пеший поход к скале Слониха в Медеуском ущелье: подъем к смотровой площадке, панорамы Алматы и гор, отдых на природе. Маршрут доступен новичкам, длится 4 часа.",
+      "url": "https://toor.kz/tury/gora-sloniha-v-medeuskom-uschele/",
+      "destinations": [
+        "shymbulak"
+      ],
+      "priceKzt": 17288,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "4 ч.",
+      "dates": [],
+      "schedule": "Ср, Пт, Сб — выезд 09:00",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-27"
+    },
+    {
+      "company": "toor",
+      "title": "Горнолыжный день на Шымбулаке",
+      "description": "Один день на высочайшем горнолыжном курорте Казахстана. Трассы для любого уровня, подъёмники и виды на Заилийский Алатау — всё рядом с Алматы.",
+      "url": "https://toor.kz/tury/shymbulak-ski/",
+      "destinations": [
+        "shymbulak"
+      ],
+      "priceKzt": 15900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "День",
+      "dates": [],
+      "schedule": "Зимний сезон",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-28"
+    },
+    {
+      "company": "toor",
+      "title": "Зимний день на Шымбулаке с детьми",
+      "description": "Однодневный тур из Алматы на Шымбулак — катание на лыжах/сноуборде для детей и взрослых. Горный воздух, снежные трассы и весёлые спуски ждут вас. Гид поможет с арендой снаряжения и подберёт подходящий маршрут.",
+      "url": "https://toor.kz/tury/shymbulak-zima-deti/",
+      "destinations": [
+        "shymbulak"
+      ],
+      "priceKzt": 13900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "День",
+      "dates": [],
+      "schedule": "Зимний сезон",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-29"
+    },
+    {
+      "company": "toor",
+      "title": "Сноуборд-кэмп на Шымбулаке",
+      "description": "Трёхдневный сноуборд-кэмп на Шымбулаке для райдеров любого уровня. Катание на лучших трассах, вечерние лекции и разбор техники с инструктором. Вас ждут фан, снег и прогресс за выходные.",
+      "url": "https://toor.kz/tury/shymbulak-snowboard/",
+      "destinations": [
+        "shymbulak"
+      ],
+      "priceKzt": 74900,
+      "priceNote": "perPerson",
+      "days": 3,
+      "durationLabel": "3 дня",
+      "dates": [],
+      "schedule": "Зимний сезон",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-30"
+    },
+    {
+      "company": "toor",
+      "title": "Тропы Шымбулака: ледник и пещера",
+      "description": "За один день вы пройдете по живописным тропам Шымбулака, увидите ледник и посетите ледяную пещеру. Маршрут начинается от Алматы и подходит для любого уровня подготовки.",
+      "url": "https://toor.kz/tury/tropy-shymbulaka-lednik-i-peschera/",
+      "destinations": [
+        "shymbulak"
+      ],
+      "priceKzt": 32146,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "6 ч.",
+      "dates": [],
+      "schedule": "Пн, Ср, Сб — выезд 07:00",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-31"
+    },
+    {
+      "company": "toor",
+      "title": "Трекинг на плато Кок-Жайляу",
+      "description": "Пеший поход на плато Кок-Жайляу — идеальный однодневный трек для тех, кто хочет увидеть Заилийский Алатау без долгой подготовки. Маршрут проходит по живописным тропам с панорамными видами на горы и город.",
+      "url": "https://toor.kz/tury/kok-zhajlyau/",
+      "destinations": [
+        "kok-zhailau"
+      ],
+      "priceKzt": 8900,
+      "priceNote": "perPerson",
+      "days": 1,
+      "durationLabel": "6 часов",
+      "dates": [],
+      "schedule": "Сб, Вс",
+      "meetingPoint": null,
+      "checkedAt": "2026-12-26",
+      "id": "toor-32"
     }
   ]
 }

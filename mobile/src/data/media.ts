@@ -1,0 +1,75 @@
+// Generated from assets/photos and assets/logos — re-run the generator when files change.
+import type { ImageSourcePropType } from 'react-native';
+
+/** Real photos (Wikimedia Commons, see assets/photos/CREDITS.md), by place id or screen name. */
+export const PHOTOS: Record<string, ImageSourcePropType> = {
+  'altyn-emel': require('../../assets/photos/altyn-emel.jpg'),
+  'avatar-default': require('../../assets/photos/avatar-default.jpg'),
+  'bao': require('../../assets/photos/bao.jpg'),
+  'bogutty': require('../../assets/photos/bogutty.jpg'),
+  'butakovka': require('../../assets/photos/butakovka.jpg'),
+  'charyn': require('../../assets/photos/charyn.jpg'),
+  'gear-checklist': require('../../assets/photos/gear-checklist.jpg'),
+  'gear-rent': require('../../assets/photos/gear-rent.jpg'),
+  'hero': require('../../assets/photos/hero.jpg'),
+  'kazachi-ozera': require('../../assets/photos/kazachi-ozera.jpg'),
+  'kok-zhailau': require('../../assets/photos/kok-zhailau.jpg'),
+  'kolsai': require('../../assets/photos/kolsai.jpg'),
+  'level-easy': require('../../assets/photos/level-easy.jpg'),
+  'level-hard': require('../../assets/photos/level-hard.jpg'),
+  'level-medium': require('../../assets/photos/level-medium.jpg'),
+  'onboarding-1': require('../../assets/photos/onboarding-1.jpg'),
+  'onboarding-2': require('../../assets/photos/onboarding-2.jpg'),
+  'shymbulak': require('../../assets/photos/shymbulak.jpg'),
+  'titov': require('../../assets/photos/titov.jpg'),
+  'turgen': require('../../assets/photos/turgen.jpg'),
+};
+
+/** Company logos taken from their own websites (see assets/logos/logos.json). */
+export const LOGOS: Record<string, ImageSourcePropType> = {
+  'azimut': require('../../assets/logos/azimut.png'),
+  'algri': require('../../assets/logos/algri.png'),
+  'monte': require('../../assets/logos/monte-emblem.png'),
+  'jaigoi': require('../../assets/logos/jaigoi.png'),
+  'skadi': require('../../assets/logos/skadi.png'),
+  'toor': require('../../assets/logos/toor.png'),
+  'gotourist': require('../../assets/logos/gotourist.png'),
+  'atlant': require('../../assets/logos/atlant.png'),
+  'tolagai': require('../../assets/logos/tolagai.png'),
+  'tobe': require('../../assets/logos/tobe.png'),
+  'peak': require('../../assets/logos/peak-emblem.png'),
+};
+
+/** Real gear and checklist-category photos (see assets/gear/CREDITS.md), by item key or `cat-<category>`. */
+export const GEAR_PHOTOS: Record<string, ImageSourcePropType> = {
+  'backpack': require('../../assets/gear/backpack.jpg'),
+  'burner': require('../../assets/gear/burner.jpg'),
+  'cat-camp': require('../../assets/gear/cat-camp.jpg'),
+  'cat-clothing': require('../../assets/gear/cat-clothing.jpg'),
+  'cat-food': require('../../assets/gear/cat-food.jpg'),
+  'cat-footwear': require('../../assets/gear/cat-footwear.jpg'),
+  'cat-gear': require('../../assets/gear/cat-gear.jpg'),
+  'cat-navigation': require('../../assets/gear/cat-navigation.jpg'),
+  'cat-safety': require('../../assets/gear/cat-safety.jpg'),
+  'cat-sun': require('../../assets/gear/cat-sun.jpg'),
+  'cat-water': require('../../assets/gear/cat-water.jpg'),
+  'cat-weather': require('../../assets/gear/cat-weather.jpg'),
+  'cat-winter': require('../../assets/gear/cat-winter.jpg'),
+  'combo2': require('../../assets/gear/combo2.jpg'),
+  'crampons': require('../../assets/gear/crampons.jpg'),
+  'gaiters': require('../../assets/gear/gaiters.jpg'),
+  'gasBurner': require('../../assets/gear/gasBurner.jpg'),
+  'gloves': require('../../assets/gear/gloves.jpg'),
+  'goggles': require('../../assets/gear/goggles.jpg'),
+  'helmet': require('../../assets/gear/helmet.jpg'),
+  'mat': require('../../assets/gear/mat.jpg'),
+  'microspikes': require('../../assets/gear/microspikes.jpg'),
+  'poles': require('../../assets/gear/poles.jpg'),
+  'skates': require('../../assets/gear/skates.jpg'),
+  'skiFullKit': require('../../assets/gear/skiFullKit.jpg'),
+  'skiPants': require('../../assets/gear/skiPants.jpg'),
+  'skiSet': require('../../assets/gear/skiSet.jpg'),
+  'sleepingBag': require('../../assets/gear/sleepingBag.jpg'),
+  'tent2': require('../../assets/gear/tent2.jpg'),
+  'trekkingPoles': require('../../assets/gear/trekkingPoles.jpg'),
+};

@@ -4,7 +4,7 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import type { Mountain } from '../data/types';
 import { useI18n } from '../i18n';
-import { colors, radius } from '../theme';
+import { colors, radius, fonts } from '../theme';
 import { HeartButton } from './HeartButton';
 import { LevelChip } from './LevelChip';
 
@@ -53,7 +53,7 @@ const styles = StyleSheet.create({
   },
   pressed: { opacity: 0.85 },
   top: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  title: { flex: 1, fontSize: 18, fontWeight: '700', color: colors.text },
+  title: { fontFamily: fonts.bold, flex: 1, fontSize: 18, color: colors.text },
   height: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -63,10 +63,10 @@ const styles = StyleSheet.create({
     paddingVertical: 4,
     borderRadius: radius.pill,
   },
-  heightText: { fontSize: 14, fontWeight: '700', color: colors.primary },
+  heightText: { fontFamily: fonts.bold, fontSize: 14, color: colors.primary },
   meta: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   metaItem: { flexDirection: 'row', alignItems: 'center', gap: 4 },
-  metaText: { fontSize: 14, color: colors.muted },
+  metaText: { fontFamily: fonts.regular, fontSize: 14, color: colors.muted },
   spacer: { flex: 1 },
-  description: { fontSize: 14, lineHeight: 20, color: colors.muted },
+  description: { fontFamily: fonts.regular, fontSize: 14, lineHeight: 20, color: colors.muted },
 });

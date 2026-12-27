@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import { Platform, StyleSheet, Text, View, useWindowDimensions, type ViewStyle } from 'react-native';
 import Svg, { Defs, LinearGradient, Path, Rect, Stop } from 'react-native-svg';
 
-import { colors } from '../theme';
+import { colors, fonts } from '../theme';
 
 const PHONE = { width: 390, height: 844 }; // iPhone 14/15
 
@@ -89,7 +89,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 28,
     backgroundColor: colors.card,
   },
-  time: { fontSize: 16, fontWeight: '600', color: colors.text, width: 60 },
+  time: { fontFamily: fonts.medium, fontSize: 16, color: colors.text, width: 60 },
   island: { width: 110, height: 32, borderRadius: 16, backgroundColor: '#111111' },
   icons: { flexDirection: 'row', alignItems: 'center', gap: 5, width: 60, justifyContent: 'flex-end' },
   screen: { flex: 1 },

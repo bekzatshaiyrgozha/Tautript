@@ -1,8 +1,8 @@
 {
   "source": "sxodim.com",
   "sourceUrl": "https://sxodim.com/almaty/article/idu-v-pohod-i-beru-s-soboy-5-mest-v-almaty-gde-mozhno-arendovat-snaryazhenie",
-  "sourceUpdated": "2026-10-21",
-  "checkedAt": "2026-12-03",
+  "sourceUpdated": "2024-08-07",
+  "checkedAt": "2026-12-26",
   "shops": [
     {
       "id": "boomprokat",
@@ -10,12 +10,16 @@
       "instagram": "boom.prokat",
       "address": "ул. Сатпаева, 4",
       "hours": "круглосуточно",
+      "site": null,
+      "priceSource": null,
       "prices": {
         "combo2": {
           "priceKzt": 4990,
           "from": true
         }
-      }
+      },
+      "closed": true,
+      "closedNote": "Яндекс Карты: «закрыто навсегда» (проверено 2026-12-27)"
     },
     {
       "id": "zev-s",
@@ -23,6 +27,8 @@
       "instagram": "zevs.rental",
       "address": "пр. Достык, 123/1",
       "hours": "ежедневно с 08:00 до 19:00",
+      "site": null,
+      "priceSource": null,
       "prices": {
         "tent2": {
           "priceKzt": 2990,
@@ -32,7 +38,9 @@
           "priceKzt": 990,
           "from": true
         }
-      }
+      },
+      "closed": true,
+      "closedNote": "Яндекс Карты: «закрыто навсегда» (проверено 2026-12-27)"
     },
     {
       "id": "gotourist",
@@ -40,6 +48,8 @@
       "instagram": "gotourist.kz",
       "address": "ул. Курмангазы, 48а, пр. Достык, 250",
       "hours": "круглосуточно",
+      "site": null,
+      "priceSource": null,
       "prices": {
         "tent2": {
           "priceKzt": 3000,
@@ -59,8 +69,10 @@
       "id": "atlant",
       "name": "Atlant",
       "instagram": "atlant_ala",
-      "address": "пр. Достык, 107/1",
+      "address": "ул. Сырмак, 10",
       "hours": "круглосуточно",
+      "site": null,
+      "priceSource": null,
       "prices": {
         "tent2": {
           "priceKzt": 3000,
@@ -80,8 +92,10 @@
       "id": "töbe",
       "name": "TÖBE",
       "instagram": "tobe.kz",
-      "address": "пр. Абая, 15",
+      "address": "пр. Абая, 10А; ул. Пушкина, 128",
       "hours": "ежедневно с 08:00 до 20:00",
+      "site": null,
+      "priceSource": null,
       "prices": {
         "tent2": {
           "priceKzt": 3000,
@@ -103,6 +117,8 @@
       "instagram": "barys_prokat",
       "address": "пр. Достык, 109",
       "hours": "ежедневно с 08:00 до 01:00",
+      "site": null,
+      "priceSource": null,
       "prices": {
         "tent2": {
           "priceKzt": 3500,
@@ -116,14 +132,18 @@
           "priceKzt": 1000,
           "from": false
         }
-      }
+      },
+      "closed": true,
+      "closedNote": "Яндекс Карты: «закрыто навсегда» (проверено 2026-12-27)"
     },
     {
       "id": "jaigoi",
       "name": "JaiGoi",
       "instagram": "jai.go.i",
       "address": "ул. Курмангазы, 33",
-      "hours": "Пн-Чт: 10:00-23:00, Пт-Вс: 09:00-23:00",
+      "hours": "ежедневно 9:00–20:00",
+      "site": "https://jaigoi.kz",
+      "priceSource": "https://jaigoi.kz/ceny-arenda-snaryazheniya-almaty/",
       "prices": {
         "tent2": {
           "priceKzt": 3500,
@@ -136,15 +156,52 @@
         "mat": {
           "priceKzt": 1000,
           "from": false
+        },
+        "skiSet": {
+          "priceKzt": 4500,
+          "from": false,
+          "sourceUrl": "https://jaigoi.kz/ceny-arenda-snaryazheniya-almaty/"
+        },
+        "skiFullKit": {
+          "priceKzt": 10000,
+          "from": false,
+          "sourceUrl": "https://jaigoi.kz/ceny-arenda-snaryazheniya-almaty/"
+        },
+        "skiPants": {
+          "priceKzt": 2000,
+          "from": false,
+          "sourceUrl": "https://jaigoi.kz/ceny-arenda-snaryazheniya-almaty/"
+        },
+        "helmet": {
+          "priceKzt": 1000,
+          "from": false,
+          "sourceUrl": "https://jaigoi.kz/ceny-arenda-snaryazheniya-almaty/"
+        },
+        "goggles": {
+          "priceKzt": 1000,
+          "from": false,
+          "sourceUrl": "https://jaigoi.kz/ceny-arenda-snaryazheniya-almaty/"
+        },
+        "gloves": {
+          "priceKzt": 1000,
+          "from": false,
+          "sourceUrl": "https://jaigoi.kz/ceny-arenda-snaryazheniya-almaty/"
+        },
+        "skates": {
+          "priceKzt": 1500,
+          "from": false,
+          "sourceUrl": "https://jaigoi.kz/ceny-arenda-snaryazheniya-almaty/"
         }
       }
     },
     {
       "id": "tolagai",
       "name": "Tolagai",
-      "instagram": "bibomen",
+      "instagram": "tolagai.rent",
       "address": "ул. Ньютона, 1",
       "hours": "ежедневно с 08:00 до 20:00",
+      "site": null,
+      "priceSource": null,
       "prices": {
         "tent2": {
           "priceKzt": 4000,
@@ -160,8 +217,10 @@
       "id": "peak",
       "name": "Peak",
       "instagram": "peak_rental",
-      "address": "ул. Сатпаева, 4",
+      "address": "ул. Ньютона, 1А",
       "hours": "круглосуточно",
+      "site": null,
+      "priceSource": null,
       "prices": {
         "tent2": {
           "priceKzt": 4000,
@@ -180,15 +239,63 @@
     {
       "id": "skadi",
       "name": "Skadi",
-      "instagram": "nurbalance",
+      "instagram": "skadi.kz",
       "address": "пр. Абая, 30",
       "hours": "ежедневно с 09:00 до 01:00",
+      "site": "https://skadi.kz",
+      "priceSource": "https://skadi.kz/",
       "prices": {
         "combo2": {
           "priceKzt": 8000,
           "from": true
+        },
+        "skiSet": {
+          "priceKzt": 3490,
+          "from": true,
+          "sourceUrl": "https://skadi.kz/"
         }
       }
+    },
+    {
+      "id": "monte",
+      "name": "Monte",
+      "instagram": "monte_almaty",
+      "address": null,
+      "hours": null,
+      "note": "Прокат для участников походов Monte",
+      "site": "https://mnt.kz",
+      "priceSource": "https://mnt.kz/snaryazhenie",
+      "prices": {
+        "trekkingPoles": {
+          "priceKzt": 1500,
+          "from": false,
+          "sourceUrl": "https://mnt.kz/snaryazhenie"
+        },
+        "microspikes": {
+          "priceKzt": 1500,
+          "from": false,
+          "sourceUrl": "https://mnt.kz/snaryazhenie"
+        },
+        "gaiters": {
+          "priceKzt": 1500,
+          "from": false,
+          "sourceUrl": "https://mnt.kz/snaryazhenie"
+        }
+      }
+    }
+  ],
+  "priceSources": [
+    {
+      "shop": "jaigoi",
+      "url": "https://jaigoi.kz/ceny-arenda-snaryazheniya-almaty/"
+    },
+    {
+      "shop": "skadi",
+      "url": "https://skadi.kz/"
+    },
+    {
+      "shop": "monte",
+      "url": "https://mnt.kz/snaryazhenie"
     }
   ]
 }

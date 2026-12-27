@@ -22,16 +22,22 @@ export type Offer = {
   /** ISO dates of departures published on the site */
   dates: string[];
   meetingPoint: string | null;
+  /**
+   * When the tour runs, in the site's own words, if it publishes no calendar dates
+   * («Сб, Вс», «Ежедневно», «Зимний сезон», «Ближайший тур весной», «нет набора»…). Russian, as on the site.
+   */
+  schedule?: string | null;
   /** ISO date when the scraper read the page */
   checkedAt: string;
 };
 
-export type CompanyId = 'azimut' | 'algri' | 'monte';
+export type CompanyId = 'azimut' | 'algri' | 'monte' | 'toor';
 
 export const COMPANIES: Record<CompanyId, { name: string; site: string; color: string }> = {
   azimut: { name: 'Azimut Travel', site: 'azimut-travel.kz', color: '#2E6FA8' },
   algri: { name: 'Algri Travel', site: 'algritravel.kz', color: '#C0562B' },
   monte: { name: 'Monte', site: 'mnt.kz', color: '#1F4D40' },
+  toor: { name: 'toor.kz', site: 'toor.kz', color: '#7A4FB5' },
 };
 
 /**
@@ -54,9 +60,11 @@ export type Tour = {
   maxDays: number;
   /** Earliest upcoming departure among all offers */
   nextDate: string | null;
+  /** A regular schedule from the sites ("Сб, Вс", "Ежедневно"), for tours without calendar dates */
+  schedule: string | null;
 };
 
-type Place = Omit<Tour, 'offers' | 'priceKzt' | 'companies' | 'minDays' | 'maxDays' | 'nextDate'>;
+type Place = Omit<Tour, 'offers' | 'priceKzt' | 'companies' | 'minDays' | 'maxDays' | 'nextDate' | 'schedule'>;
 
 const PLACES: Place[] = [
   {
@@ -106,9 +114,9 @@ const PLACES: Place[] = [
     name: { kk: 'Түрген және Есік', ru: 'Тургень и Иссык', en: 'Turgen and Issyk' },
     area: { kk: 'Түрген шатқалы, Ассы үстірті', ru: 'Тургенское ущелье, плато Ассы', en: 'Turgen Gorge, Assy Plateau' },
     description: {
-      kk: 'Аю сарқырамасы, Ассы үстірті және Есік көлі — Алматыдан бір күндік сапар.',
-      ru: 'Медвежий водопад, плато Ассы и озеро Иссык — поездка на один день из Алматы.',
-      en: 'Bear Waterfall, the Assy Plateau and Lake Issyk — a day trip from Almaty.',
+      kk: 'Аю және Қайрақ сарқырамалары, Ассы үстірті және Есік көлі — Алматыдан бір күндік сапар.',
+      ru: 'Медвежий и Кайракский водопады, плато Ассы и озеро Иссык — поездка на один день из Алматы.',
+      en: 'Bear and Kairak waterfalls, the Assy Plateau and Lake Issyk — a day trip from Almaty.',
     },
   },
   {
@@ -150,6 +158,58 @@ const PLACES: Place[] = [
       en: 'The Aktau and Katutau mountains and the Singing Dune — a long off-road trip.',
     },
   },
+  {
+    id: 'shymbulak',
+    art: 'peak',
+    level: 'easy',
+    seasons: ['spring', 'summer', 'autumn', 'winter'],
+    name: { kk: 'Медеу және Шымбұлақ', ru: 'Медеу и Шымбулак', en: 'Medeu and Shymbulak' },
+    area: { kk: 'Кіші Алматы шатқалы', ru: 'Ущелье Малая Алматинка', en: 'Malaya Almatinka Gorge' },
+    description: {
+      kk: 'Биік таулы Медеу мұз айдыны мен Шымбұлақ тау шаңғысы курорты — қаладан жарты сағаттық жерде. Аспалы жол, шаңғы тебу және шыңдарға жаяу көтерілу.',
+      ru: 'Высокогорный каток Медеу и горнолыжный курорт Шымбулак — в получасе от города. Канатная дорога, лыжи и пешие подъёмы к вершинам.',
+      en: 'The high-mountain Medeu skating rink and the Shymbulak ski resort, half an hour from the city. Cable car, skiing and hikes up to the peaks.',
+    },
+  },
+  {
+    id: 'bogutty',
+    art: 'gorge',
+    level: 'easy',
+    seasons: ['spring', 'summer', 'autumn'],
+    name: { kk: 'Боғұты таулары', ru: 'Горы Богуты', en: 'Bogutty Mountains' },
+    area: { kk: 'Алматы облысы, Шарынға баратын жолда', ru: 'Алматинская область, по дороге на Чарын', en: 'Almaty Region, on the way to Charyn' },
+    description: {
+      kk: 'Марс бетіне ұқсайтын қызыл-сары беткейлер. Жол талғамайтын көлікпен бір күндік сапар.',
+      ru: 'Красно-рыжие склоны, похожие на марсианский пейзаж. Поездка на внедорожнике на один день.',
+      en: 'Red and orange slopes that look like Mars. A one-day off-road trip.',
+    },
+  },
+  {
+    id: 'titov',
+    art: 'lake',
+    level: 'hard',
+    seasons: ['summer', 'autumn'],
+    name: { kk: 'Титов көлі', ru: 'Озеро Титова', en: 'Titov Lake' },
+    area: { kk: 'Горельник шатқалы', ru: 'Ущелье Горельник', en: 'Gorelnik Gorge' },
+    description: {
+      kk: 'Горельник шатқалынан жоғары жатқан биік таулы көл. Ұзақ бір күндік жорық немесе Титов асуы арқылы екі күндік маршрут.',
+      ru: 'Высокогорное озеро над ущельем Горельник. Долгий однодневный поход или двухдневный маршрут через перевал Титова.',
+      en: 'A high mountain lake above Gorelnik Gorge. A long day hike or a two-day route over Titov Pass.',
+    },
+  },
+  {
+    id: 'kazachi-ozera',
+    art: 'lakes',
+    level: 'hard',
+    seasons: ['summer', 'autumn'],
+    name: { kk: 'Казачьи көлдері', ru: 'Казачьи озёра', en: 'Cossack Lakes' },
+    area: { kk: 'Қаскелең шатқалы', ru: 'Каскеленское ущелье', en: 'Kaskelen Gorge' },
+    description: {
+      kk: 'Қаскелең шатқалындағы тау көлдерінің тізбегі. Шатырда түнейтін екі күндік жорық.',
+      ru: 'Цепочка горных озёр в Каскеленском ущелье. Двухдневный поход с ночёвкой в палатках.',
+      en: 'A chain of mountain lakes in Kaskelen Gorge. A two-day hike with a night in tents.',
+    },
+  },
 ];
 
 export const OFFERS = scraped.offers as Offer[];
@@ -167,6 +227,8 @@ export function upcomingDates(offer: Offer, today = todayIso()): string[] {
   return offer.dates.filter((date) => date >= today);
 }
 
+const REGULAR = /Ежедневно|(^|[\s,])(Пн|Вт|Ср|Чт|Пт|Сб|Вс)($|[\s,—])/;
+
 function build(place: Place): Tour {
   const offers = OFFERS.filter((o) => o.destinations.includes(place.id));
   const prices = offers.map((o) => o.priceKzt).filter((p): p is number => p !== null);
@@ -179,6 +241,7 @@ function build(place: Place): Tour {
     minDays: offers.length ? Math.min(...offers.map((o) => o.days)) : 1,
     maxDays: offers.length ? Math.max(...offers.map((o) => o.days)) : 1,
     nextDate: upcoming[0] ?? null,
+    schedule: offers.map((o) => o.schedule).find((x): x is string => !!x && REGULAR.test(x)) ?? null,
   };
 }
 

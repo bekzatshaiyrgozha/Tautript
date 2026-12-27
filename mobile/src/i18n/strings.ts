@@ -1,3 +1,7 @@
+import { CHECKLIST_EN, CHECKLIST_KK, CHECKLIST_RU } from './checklistStrings';
+import { FAVORITES_EN, FAVORITES_KK, FAVORITES_RU } from './favoritesStrings';
+import { PROFILE_EN, PROFILE_KK, PROFILE_RU } from './profileStrings';
+import { AUTH_EN, AUTH_KK, AUTH_RU } from './authStrings';
 import { TOURS_EN, TOURS_KK, TOURS_RU } from './toursStrings';
 import type { Lang } from './types';
 
@@ -9,7 +13,7 @@ const kk = {
 
   'tabs.home': 'Басты бет',
   'tabs.routes': 'Маршруттар',
-  'tabs.favorites': 'Таңдаулылар',
+  'tabs.favorites': 'Таңдаулы',
   'tabs.profile': 'Профиль',
 
   'home.hello': 'Сәлем, {name}!',
@@ -134,7 +138,7 @@ const kk = {
   'signup.fullNamePlaceholder': 'Айгерім Нұрланқызы',
   'signup.birthday': 'Туған күні',
   'signup.birthdayPlaceholder': 'КК.АА.ЖЖЖЖ',
-  'signup.errBirthday': 'Күнді КК.АА.ЖЖЖЖ түрінде жазыңыз',
+  'signup.errBirthday': 'Нақты күнді КК.АА.ЖЖЖЖ түрінде жазыңыз',
   'signup.gender': 'Жынысы',
   'signup.male': 'Ер',
   'signup.female': 'Әйел',
@@ -146,7 +150,7 @@ const kk = {
   'pref.camping': 'Кемпинг',
   'pref.climbing': 'Альпинизм',
   'pref.easy_walks': 'Жеңіл серуен',
-  'pref.winter': 'Қысқы поход',
+  'pref.winter': 'Қысқы жорық',
   'pref.glaciers': 'Мұздықтар',
   'forgot.title': 'Құпиясөзді қалпына келтіру',
   'forgot.subtitle': 'Email-ді жазыңыз — біз растау кодын жібереміз.',
@@ -154,6 +158,10 @@ const kk = {
   'forgot.newPassword': 'Жаңа құпиясөз',
   'forgot.save': 'Сақтап, кіру',
   ...TOURS_KK,
+  ...AUTH_KK,
+  ...CHECKLIST_KK,
+  ...PROFILE_KK,
+  ...FAVORITES_KK,
 };
 
 export type StringKey = keyof typeof kk;
@@ -292,7 +300,7 @@ const ru: Strings = {
   'signup.fullNamePlaceholder': 'Айгерим Нурланкызы',
   'signup.birthday': 'Дата рождения',
   'signup.birthdayPlaceholder': 'ДД.ММ.ГГГГ',
-  'signup.errBirthday': 'Введите дату в формате ДД.ММ.ГГГГ',
+  'signup.errBirthday': 'Введите существующую дату в формате ДД.ММ.ГГГГ',
   'signup.gender': 'Пол',
   'signup.male': 'Мужской',
   'signup.female': 'Женский',
@@ -312,6 +320,10 @@ const ru: Strings = {
   'forgot.newPassword': 'Новый пароль',
   'forgot.save': 'Сохранить и войти',
   ...TOURS_RU,
+  ...AUTH_RU,
+  ...CHECKLIST_RU,
+  ...PROFILE_RU,
+  ...FAVORITES_RU,
 };
 
 const en: Strings = {
@@ -447,7 +459,7 @@ const en: Strings = {
   'signup.fullNamePlaceholder': 'Aigerim Nurlankyzy',
   'signup.birthday': 'Birthday',
   'signup.birthdayPlaceholder': 'DD.MM.YYYY',
-  'signup.errBirthday': 'Use the DD.MM.YYYY format',
+  'signup.errBirthday': 'Enter a real date as DD.MM.YYYY',
   'signup.gender': 'Gender',
   'signup.male': 'Male',
   'signup.female': 'Female',
@@ -467,6 +479,10 @@ const en: Strings = {
   'forgot.newPassword': 'New password',
   'forgot.save': 'Save and sign in',
   ...TOURS_EN,
+  ...AUTH_EN,
+  ...CHECKLIST_EN,
+  ...PROFILE_EN,
+  ...FAVORITES_EN,
 };
 
 export const STRINGS: Record<Lang, Strings> = { kk, ru, en };

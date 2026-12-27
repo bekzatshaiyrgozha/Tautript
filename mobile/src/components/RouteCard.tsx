@@ -4,7 +4,7 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import type { Route } from '../data/types';
 import { useI18n } from '../i18n';
-import { colors, radius } from '../theme';
+import { colors, radius, fonts } from '../theme';
 import { HeartButton } from './HeartButton';
 import { LevelChip } from './LevelChip';
 
@@ -62,11 +62,11 @@ const styles = StyleSheet.create({
   pressed: { opacity: 0.85 },
   top: { flexDirection: 'row', alignItems: 'flex-start', gap: 8 },
   titleBox: { flex: 1, gap: 2 },
-  title: { fontSize: 17, fontWeight: '700', color: colors.text },
-  start: { fontSize: 13, color: colors.muted },
+  title: { fontFamily: fonts.bold, fontSize: 17, color: colors.text },
+  start: { fontFamily: fonts.regular, fontSize: 13, color: colors.muted },
   stats: { flexDirection: 'row', gap: 16 },
   stat: { flexDirection: 'row', alignItems: 'center', gap: 4 },
-  statText: { fontSize: 14, fontWeight: '600', color: colors.text },
+  statText: { fontFamily: fonts.medium, fontSize: 14, color: colors.text },
   bottom: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  season: { fontSize: 13, color: colors.muted },
+  season: { fontFamily: fonts.regular, fontSize: 13, color: colors.muted },
 });

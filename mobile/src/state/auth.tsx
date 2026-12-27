@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 
 import * as authApi from '../api/auth';
-import type { AuthResponse, RegisterPayload, User } from '../api/auth';
+import type { AuthResponse, RegisterPayload, SocialProvider, User } from '../api/auth';
 import { ApiError } from '../api/client';
 import { tokenStorage } from './tokenStorage';
 
@@ -15,6 +15,8 @@ type AuthState =
 
 type Auth = AuthState & {
   signIn: (email: string, password: string) => Promise<void>;
+  /** Apple / Facebook — demo build only (see api/auth.ts socialLogin) */
+  signInWithProvider: (provider: SocialProvider) => Promise<void>;
   completeSignup: (payload: RegisterPayload) => Promise<void>;
   resetPassword: (email: string, code: string, newPassword: string) => Promise<void>;
   signOut: () => Promise<void>;
@@ -69,6 +71,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     () => ({
       ...state,
       signIn: async (email, password) => startSession(await authApi.login(email, password)),
+      signInWithProvider: async (provider) => startSession(await authApi.socialLogin(provider)),
       completeSignup: async (payload) => startSession(await authApi.register(payload)),
       resetPassword: async (email, code, newPassword) =>
         startSession(await authApi.passwordReset(email, code, newPassword)),
